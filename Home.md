@@ -1,0 +1,3 @@
+## What is Piranha.Core
+
+This is the **completely rewritten** version of Piranha CMS for the new .NET core runtime & Entity Framework 7. The initial version of Piranha CMS was created in 2011 with the intention to be a simple CMS for ASP.NET WebPages only. This new version has been designed not only with the functionality of the current version in mind (20 versions later), but also to provide a cleaner and more concise foundation to build future functionality on.
