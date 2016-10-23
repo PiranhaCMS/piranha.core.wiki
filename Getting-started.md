@@ -20,16 +20,38 @@ Once the services has been configure you initialize the Piranha CMS application 
       app.UsePiranha();
     }
 
-### Configuring middleware
+## The available middleware
 
-    // Middleware handling post archives
+### Archives
+
     app.UsePiranhaArchives();
-    // Middleware handling page routing
+
+Middleware for automatically handling post archives for categories. The archive middleware supports filtering on `year`, `month` and paging. The paging always comes last in the URL syntax:
+
+    GET /{category}/{year?}/{month?}/page/{pagenum?}
+
+### Pages
+
     app.UsePiranhaPages();
-    // Middleware handling post routing
+
+Middleware that handles all routing for pages based on slug. Requests for the site startpage with an empty URL is not handled by this middleware.
+
+### Posts
+
     app.UsePiranhaPosts();
-    // Middleware handling routing for the application root
+
+Middleware that handles all routing for posts based on slug. Post permalinks are constructed from its category & slug.
+
+    GET /{category}/{slug}
+
+### Startpage
+
     app.UsePiranhaStartPage();
 
-    // Adds all of the above middleware
+Middleware that handles requests to the site with an empty request URL.
+
+### Give me everything
+
     app.UsePiranha();
+
+Simply activates all of the above middleware.
