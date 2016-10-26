@@ -1,22 +1,23 @@
 ## Configuring the services
 
-Piranha CMS needs to have its application Api resolved which is preferably configured along with the other services. If the Api needs other services these should be registered as well. In the following example we're using the Entity Framework Api provider.
+When configuring the services you should add all of the Piranha modules you want to use, for example the data provider for Entity Framework and the manager interface.
 
     public void ConfigureServices(IServiceCollection services) {
       ...
 
-      services.AddDbContext<Piranha.EF.Db>(...);
-      services.AddScoped<IApi, Piranha.EF.Api>();
+      services.AddPiranhaEF(options => options.UseSqlServer(Configuration.GetConnectionString("Piranha")));
+      services.AddPiranhaManager();
     }
 
 ## Configure the application
 
-Once the services has been configure you initialize the Piranha CMS application and then add the parts you want to use in your web application. The following example uses all of the available middleware. When you initialize the application you provide the different modules your application uses, in the following example the Entity Framework module is used.
+Once the services has been configure you initialize the Piranha CMS application. The following example uses all of the available middleware. When you initialize the application you can provide additional modules that was not registered in `ConfigureServices` as well.
 
     public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory) {
       // Initialize the piranha application
-      App.Init(api, new Piranha.EF.Module());
+      App.Init(api);
 
+      // Use all of the available middleware
       app.UsePiranha();
     }
 
