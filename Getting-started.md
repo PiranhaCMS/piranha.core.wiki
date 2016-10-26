@@ -5,7 +5,8 @@ When configuring the services you should add all of the Piranha modules you want
     public void ConfigureServices(IServiceCollection services) {
       ...
 
-      services.AddPiranhaEF(options => options.UseSqlServer(Configuration.GetConnectionString("Piranha")));
+      services.AddPiranhaEF(options => 
+        options.UseSqlServer(Configuration.GetConnectionString("Piranha")));
       services.AddPiranhaManager();
     }
 
