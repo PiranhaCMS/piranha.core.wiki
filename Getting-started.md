@@ -61,6 +61,8 @@ Middleware that handles all routing for posts based on slug. Post permalinks are
 
 Middleware that handles requests to the site with an empty request URL.
 
+    GET /
+
 ### Give me everything
 
     app.UsePiranha();
