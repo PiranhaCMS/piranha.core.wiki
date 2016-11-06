@@ -1,4 +1,4 @@
 * **Getting started**
-  * [[Configure services|Getting-started#configure-services]]
-  * [[Configure|Getting-started#configure]]
-  * [[Middleware|Getting-started#middleware]]
+  * [[Configure services|Getting-started]]
+  * [[Configure|Getting-started#Configure]]
+  * [[Middleware|Getting-started#Middleware]]
