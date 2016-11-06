@@ -1,4 +1,4 @@
-## Configuring the services
+## Configure the services
 
 When configuring the services you should add all of the Piranha modules you want to use, for example the data provider for Entity Framework and the manager interface.
 
