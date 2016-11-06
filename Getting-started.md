@@ -20,6 +20,7 @@ Once the services has been configure you initialize the Piranha CMS application.
 
       // Use all of the available middleware
       app.UsePiranha();
+      app.UsePiranhaManager();
     }
 
 ## The available middleware
