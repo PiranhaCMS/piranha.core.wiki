@@ -45,6 +45,8 @@ Middleware for automatically handling post archives for categories. The archive 
 
 Middleware that handles all routing for pages based on slug. Requests for the site startpage with an empty URL is not handled by this middleware.
 
+    GET /{slug}
+
 ### Posts
 
     app.UsePiranhaPosts();
