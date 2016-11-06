@@ -16,12 +16,16 @@ When configuring the services you should add all of the Piranha modules you want
 Once the services has been configure you initialize the Piranha CMS application. The following example uses all of the available middleware. When you initialize the application you can provide additional modules that was not registered in `ConfigureServices` as well.
 
     public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory) {
+      ...
+
       // Initialize the piranha application
       App.Init(api);
 
       // Use all of the available middleware
       app.UsePiranha();
       app.UsePiranhaManager();
+
+      ...
     }
 
 <a name="Middleware" />
