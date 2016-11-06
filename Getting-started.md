@@ -1,3 +1,4 @@
+<a name="Configure-services" />
 ## Configure the services
 
 When configuring the services you should add all of the Piranha modules you want to use, for example the data provider for Entity Framework and the manager interface.
@@ -10,6 +11,7 @@ When configuring the services you should add all of the Piranha modules you want
       services.AddPiranhaManager();
     }
 
+<a name="Configure" />
 ## Configure the application
 
 Once the services has been configure you initialize the Piranha CMS application. The following example uses all of the available middleware. When you initialize the application you can provide additional modules that was not registered in `ConfigureServices` as well.
@@ -23,6 +25,7 @@ Once the services has been configure you initialize the Piranha CMS application.
       app.UsePiranhaManager();
     }
 
+<a name="Middleware" />
 ## The available middleware
 
 ### Archives
