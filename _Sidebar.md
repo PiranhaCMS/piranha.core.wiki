@@ -6,3 +6,6 @@
 * **Api**
   * [[Introduction|Api]]
   * [[Page repository]]
+
+* **Pages**
+  * [[Page types]]
