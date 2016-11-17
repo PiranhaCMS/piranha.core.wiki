@@ -57,11 +57,19 @@ If you plan on working with **dynamic** page models the natural choice is to bui
       ]
     }
 
-| Page type setting | Type   | Description |
-|-------------------|--------|-------------|
-| Id                | string | **Mandatory**: The unique id used when accessing the region from the page model. |
-| Title             | string | The display title used in the manager interface. If empty the Id will be used. |
+| Page type         | Value  | Description |
+|:------------------|:-------|:------------|
+| Id                | string | **Mandatory**: The unique id. |
+| Title             | string | **Mandatory**: The display title used in the manager interface. |
 | Route             | string | The route used for handling requests. |
+
+| Region            | Value  | Description |
+|:------------------|:-------|:------------|
+| Id                | string | **Mandatory**: The unique id used when accessing the region from the page model. |
+| Title             | string | Display title used in the manager interface. If empty the `Id` will be used. |
+| Collection        | bool   | If the region is a collection of values. |
+| Max               | int    | The maximum number of items if this is a collection. |
+| Min               | int    | The minimum number of items if this is a collection. |
 
 To build your page types from your `Startup.cs` you use the following syntax.
 
