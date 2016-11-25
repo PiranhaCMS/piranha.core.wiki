@@ -7,5 +7,5 @@
   * [[Introduction|Api]]
   * [[Page repository]]
 
-* **Date types**
+* **Data types**
   * [[Page types]]
