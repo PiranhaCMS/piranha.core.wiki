@@ -104,7 +104,7 @@ If you plan on working with strongly typed page models it's logical to use Attri
         public HtmlField Content { get; set; }
         [Region]
         public IntroBlock Intro { get; set; }
-        [Region]
+        [Region(Max = 4)]
         public IList<SliderItem> Slider { get; set; }
 
         public StartPageModel() {
