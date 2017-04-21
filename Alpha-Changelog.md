@@ -1,13 +1,25 @@
 On this page you can see what has happened between the different alpha releases available on NuGet.
 
-## 4.0.0-alpha3
+### 4.0.0-alpha4
+**2017-04-21**
+
+* Fixed manager crash in collection regions. #73
+* Fixed media upload in Edge. #72
+* Show all media information in the preview modal. #65
+* Support for video in the preview modal. #70
+
+***
+
+### 4.0.0-alpha3
 **2017-04-20**
 
 * Added `FieldOptions` for PageTypes
 * Handling of default site in `SiteRepository`
 * Manager views for Sites.
 
-## 4.0.0-alpha1
+***
+
+### 4.0.0-alpha1
 **2017-04-19**
 
 First official alpha release.
