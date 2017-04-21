@@ -1,3 +1,5 @@
+* [[Alpha Changelog|Alpha-changelog]]
+
 * **Getting started**
   * [[Configure services|Getting-started]]
   * [[Configure|Getting-started#Configure]]
