@@ -1,5 +1,13 @@
 On this page you can see what has happened between the different alpha releases available on NuGet.
 
+### 4.0.0-alpha5
+**2017-04-25**
+
+* Support for collection regions. #74
+* Support for controlling region list titels.
+* Fixed repository bug not removing old list items.
+* Support for specifying column width for fields in the manager.
+
 ### 4.0.0-alpha4
 **2017-04-21**
 
