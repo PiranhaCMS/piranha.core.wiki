@@ -10,6 +10,8 @@ On this page you can see what has happened between the different alpha releases 
 * Added Firefox fix for draggable region items. [#81](https://github.com/PiranhaCMS/piranha.core/issues/81)
 * Fixed repository bug for uninitialized region items. [#80](https://github.com/PiranhaCMS/piranha.core/issues/80)
 
+***
+
 ### 4.0.0-alpha5
 **2017-04-25**
 
@@ -17,6 +19,8 @@ On this page you can see what has happened between the different alpha releases 
 * Support for controlling region list titels.
 * Fixed repository bug not removing old list items.
 * Support for specifying column width for fields in the manager.
+
+***
 
 ### 4.0.0-alpha4
 **2017-04-21**
