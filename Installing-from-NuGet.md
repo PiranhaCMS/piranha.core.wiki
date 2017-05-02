@@ -55,3 +55,14 @@ Provider for storing uploaded media assets locally on disc together with the web
     > install-package piranha.manager -pre
 
 This is the manager interface for working and maintaining CMS data from a web browser. Built with AspNetCore Mvc & Bootstrap.
+
+### References
+
+* `Microsoft.AspNetCore (>= 1.1.1)`
+* `Microsoft.AspNetCore.Mvc (>= 1.1.2)`
+* `Microsoft.AspNetCore.Session (>= 1.1.1)`
+* `Microsoft.AspNetCore.StaticFiles (>= 1.1.1)`
+* `Microsoft.Extensions.FileProviders.Embedded (>= 1.1.0)`
+* `NETStandard.Library (>= 1.6.1)`
+* `Piranha`
+* `Piranha.AspNetCore`
