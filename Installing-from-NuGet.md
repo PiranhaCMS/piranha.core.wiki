@@ -19,13 +19,30 @@ This is the core package containing data access, application models and interfac
 
     > install-package piranha.aspnet -pre
 
+### References
+
+* `Microsoft.AspNet.Http (>= 1.1.1)`
+* `Microsoft.AspNet.Http.Extensions (>= 1.1.1)`
+* `NETStandard.Library (>= 1.6.1)`
+* `Piranha`
+
 ## Piranha.AttributeBuilder
 
     > install-package piranha.attributebuilder -pre
 
+### References
+
+* `NETStandard.Library (>= 1.6.1)`
+* `Piranha`
+
 ## Piranha.Local.FileStorage
 
     > install-package piranha.local.filestorage -pre
+
+### References
+
+* `NETStandard.Library (>= 1.6.1)`
+* `Piranha`
 
 ## Piranha.Manager
 
