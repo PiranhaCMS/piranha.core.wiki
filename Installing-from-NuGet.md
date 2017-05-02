@@ -15,9 +15,11 @@ This is the core package containing data access, application models and interfac
 * `NETStandard.Library (>= 1.6.1)`
 * `Newtonsoft.Json (>= 9.0.1)`
 
-## Piranha.AspNet
+## Piranha.AspNetCore
 
-    > install-package piranha.aspnet -pre
+    > install-package piranha.aspnetcore -pre
+
+Middleware and extensions for AspNetCore.
 
 ### References
 
@@ -30,6 +32,8 @@ This is the core package containing data access, application models and interfac
 
     > install-package piranha.attributebuilder -pre
 
+Package for defining and building page types from attributes. This is the prefered way to import and synchronize content types.
+
 ### References
 
 * `NETStandard.Library (>= 1.6.1)`
@@ -39,6 +43,8 @@ This is the core package containing data access, application models and interfac
 
     > install-package piranha.local.filestorage -pre
 
+Provider for storing uploaded media assets locally on disc together with the web application.
+
 ### References
 
 * `NETStandard.Library (>= 1.6.1)`
@@ -47,3 +53,5 @@ This is the core package containing data access, application models and interfac
 ## Piranha.Manager
 
     > install-package piranha.manager -pre
+
+This is the manager interface for working and maintaining CMS data from a web browser. Built with AspNetCore Mvc & Bootstrap.
