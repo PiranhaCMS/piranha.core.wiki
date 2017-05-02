@@ -1,7 +1,7 @@
 * [[Alpha Changelog|Alpha-changelog]]
 
 * **Getting started**
-  * [[Installing From NuGet]]
+  * [[Installing from NuGet]]
   * [[Configure services|Getting-started]]
   * [[Configure|Getting-started#Configure]]
   * [[Middleware|Getting-started#Middleware]]
