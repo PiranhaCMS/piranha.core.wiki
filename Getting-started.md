@@ -11,6 +11,7 @@ When configuring the services you should add all of the Piranha modules you want
     }
 
 <a name="Configure" />
+
 ## Configure the application
 
 Once the services has been configure you initialize the Piranha CMS application. The following example uses all of the available middleware. When you initialize the application you can provide additional modules that was not registered in `ConfigureServices` as well.
