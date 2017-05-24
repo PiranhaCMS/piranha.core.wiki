@@ -13,9 +13,9 @@ On this page you can see what has happened between the different alpha releases 
 * Added media asset update from the manager. [#94](https://github.com/PiranhaCMS/piranha.core/issues/94)
 * Fixed attribute builder region sorting. [#88](https://github.com/PiranhaCMS/piranha.core/issues/88)
 * Adjusted media modal. [#93](https://github.com/PiranhaCMS/piranha.core/issues/93)
-* Added CI-build for Linux/Mac OS X
-* Added Test Coverage
-* Fixed cache bug in PageRepository`.
+* Added CI-build for Linux/Mac OS X.
+* Added Test Coverage.
+* Fixed cache bug in `PageRepository`.
 
 ***
 
