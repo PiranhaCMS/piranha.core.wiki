@@ -1,4 +1,4 @@
-![piranha.core](http://piranhacms.org/assets/pcms_core.png)
+![piranha.core](http://piranhacms.org/assets/pcms_core_2.png)
 
 ## What is Piranha.Core
 
