@@ -16,7 +16,7 @@ On this page you can see what has happened between the different alpha releases 
 * Added CI-build for Linux/Mac OS X.
 * Added Test Coverage.
 * Fixed cache bug in `PageRepository`.
-* Changed Markdown component to `Markdig`.
+* Changed Markdown component to [Markdig](https://github.com/lunet-io/markdig).
 
 ***
 
