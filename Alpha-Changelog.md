@@ -1,5 +1,24 @@
 On this page you can see what has happened between the different alpha releases available on NuGet.
 
+### 4.0.0-alpha7
+**2017-05-23**
+
+* Added manager config views. [#101](https://github.com/PiranhaCMS/piranha.core/issues/101)
+* Added repository support for hierarchical page slugs. [#59](https://github.com/PiranhaCMS/piranha.core/issues/59)
+* Support for custom field serializers. [#100](https://github.com/PiranhaCMS/piranha.core/issues/100)
+* Added caching to the `MediaRepository` [#58](https://github.com/PiranhaCMS/piranha.core/issues/58)
+* Fixed page edit for multiple sites [#99](https://github.com/PiranhaCMS/piranha.core/issues/99)
+* Added delete site to the manager. [#98](https://github.com/PiranhaCMS/piranha.core/issues/98)
+* Added logging to AspNet middleware. [#14](https://github.com/PiranhaCMS/piranha.core/issues/14)
+* Added media asset update from the manager. [#94](https://github.com/PiranhaCMS/piranha.core/issues/94)
+* Fixed attribute builder region sorting. [#88](https://github.com/PiranhaCMS/piranha.core/issues/88)
+* Adjusted media modal. [#93](https://github.com/PiranhaCMS/piranha.core/issues/93)
+* Added CI-build for Linux/Mac OS X
+* Added Test Coverage
+* Fixed cache bug in PageRepository`.
+
+***
+
 ### 4.0.0-alpha6
 **2017-05-02**
 
