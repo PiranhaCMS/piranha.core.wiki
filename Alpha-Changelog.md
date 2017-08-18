@@ -3,9 +3,9 @@ On this page you can see what has happened between the different alpha releases 
 ### 4.0.0-alpha8
 **2017-08-18**
 
-* Added sitemap expand/collapse. [#106](https://github.com/PiranhaCMS/piranha.core/issues/106)
-* Added config for expanded levels. [#107](https://github.com/PiranhaCMS/piranha.core/issues/107)
 * Added auth support in the manager. [#82](https://github.com/PiranhaCMS/piranha.core/issues/82)
+* Added config for expanded levels. [#107](https://github.com/PiranhaCMS/piranha.core/issues/107)
+* Added sitemap expand/collapse. [#106](https://github.com/PiranhaCMS/piranha.core/issues/106)
 * Fixed missing caching in media repository.
 
 ### 4.0.0-alpha7
