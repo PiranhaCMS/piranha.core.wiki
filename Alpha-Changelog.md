@@ -1,5 +1,14 @@
 On this page you can see what has happened between the different alpha releases available on NuGet.
 
+### 4.0.0-alpha9
+**2017-08-26**
+
+* Upgraded to `NetStandard 2.0` [#113](https://github.com/PiranhaCMS/piranha.core/issues/113)
+* Added local TinyMCE & Image dialog. [#84](https://github.com/PiranhaCMS/piranha.core/issues/84)
+* Added support for multiple Page Routes. [#112](https://github.com/PiranhaCMS/piranha.core/issues/112)
+* Added `IApi` to support unit testing. [#103](https://github.com/PiranhaCMS/piranha.core/issues/103)
+* Added media modal upload. [#68](https://github.com/PiranhaCMS/piranha.core/issues/68)
+
 ### 4.0.0-alpha8
 **2017-08-18**
 
