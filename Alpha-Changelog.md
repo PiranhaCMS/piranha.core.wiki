@@ -9,6 +9,8 @@ On this page you can see what has happened between the different alpha releases 
 * Added `IApi` to support unit testing. [#103](https://github.com/PiranhaCMS/piranha.core/issues/103)
 * Added media modal upload. [#68](https://github.com/PiranhaCMS/piranha.core/issues/68)
 
+***
+
 ### 4.0.0-alpha8
 **2017-08-18**
 
@@ -16,6 +18,8 @@ On this page you can see what has happened between the different alpha releases 
 * Added config for expanded levels. [#107](https://github.com/PiranhaCMS/piranha.core/issues/107)
 * Added sitemap expand/collapse. [#106](https://github.com/PiranhaCMS/piranha.core/issues/106)
 * Fixed missing caching in media repository.
+
+***
 
 ### 4.0.0-alpha7
 **2017-05-23**
