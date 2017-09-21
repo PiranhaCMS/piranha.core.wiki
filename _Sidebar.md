@@ -12,7 +12,7 @@
 
 * **Content Types**
   * Content Type Anatomy
-  * Field Types
+  * [[Field Types]]
   * Page Types
 
 * **Extending**
