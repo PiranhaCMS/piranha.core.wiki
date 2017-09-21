@@ -1,3 +1,0 @@
-The `IApi` interface exposes all of repositories that should be used for accessing data. Using the repository ensures that you can easily switch implementation for your Api without having to rewrite any code. For example, the low level syntax for accessing data in a SQL database would be very different from a NoSQL database, but the Api would be the same.
-
-The Api is configured as a service in the startup code of your application. Some Api providers might have shorthands for registering themselves like for example `Piranha.EF`.
