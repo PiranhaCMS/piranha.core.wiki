@@ -3,13 +3,17 @@
 * **Getting started**
   * [[Installing from NuGet]]
   * [[Installing from GitHub]]
-  * [[Configure services|Getting-started]]
-  * [[Configure|Getting-started#Configure]]
-  * [[Middleware|Getting-started#Middleware]]
 
-* **Api**
-  * [[Introduction|Api]]
-  * [[Page repository]]
+* **Basics**
+  * Project setup
+  * Models & Routing
+  * Controllers
+  * Views
 
-* **Data types**
-  * [[Page types]]
+* **Content Types**
+  * Content Type Anatomy
+  * Field Types
+  * Page Types
+
+* **Extending**
+  * Custom Fields
