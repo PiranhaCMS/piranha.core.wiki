@@ -5,7 +5,7 @@
   * [[Installing from GitHub]]
 
 * **Basics**
-  * Project setup
+  * [[Project Setup]]
   * Models & Routing
   * Controllers
   * Views
