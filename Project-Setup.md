@@ -55,3 +55,19 @@ Once the services has been configure you initialize the Piranha CMS application.
     }
 
 The important part here is the **order** in which middleware is registered. The current `security` component should always be registered before the rest of the Piranha middleware, and the rest of the Piranha middleware should be registered **before** MVC. This is needed as the middleware re-writes the request and passes it on to the correct MVC route that should handle it.
+
+## Specifying which parts of the application to use
+
+Even though Piranha gives you the simple `app.UsePiranha()`, in some cases you might want to specify exactly which middleware to include in your application pipeline. To do so, the following extension methods are available.
+
+### Pages
+
+    app.UsePiranhaPages();
+
+This adds the middleware that tries to resolve an incoming request to the slugs available for the current site.
+
+### StartPage
+
+    app.UsePiranhaStartPage();
+
+Adds the middleware that resolves requests to the site root.
