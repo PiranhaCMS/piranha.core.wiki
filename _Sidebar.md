@@ -11,7 +11,7 @@
   * Views
 
 * **Content Types**
-  * Content Type Anatomy
+  * [[Content Type Anatomy]]
   * [[Field Types]]
   * Page Types
 
