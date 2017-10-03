@@ -20,5 +20,5 @@
   * Custom Fields
   * Custom Serializers
   * Authentication
-  * Storage manager
+  * File Storage
   * Caching
