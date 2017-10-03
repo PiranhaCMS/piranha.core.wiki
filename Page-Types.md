@@ -1,6 +1,6 @@
 Page types are the content templates for your pages. Remember that this does not necessarily mean that all pages of the same Page type has to be rendered the same way, it simply means that they contain the same fields.
 
-## Defining Page Types
+## Defining A Page Type
 
 The preferred way of defining and importing Page types is by using the package `Piranha.AttributeBuilder`. By using this package you can directly mark your **Page models** with the Attributes needed. Here's a simple example of a page with a single `MarkdownField` as content.
 
