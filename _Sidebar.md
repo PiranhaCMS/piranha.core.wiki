@@ -13,7 +13,7 @@
 * **Content Types**
   * [[Content Type Anatomy]]
   * [[Field Types]]
-  * Page Types
+  * [[Page Types]]
   * Serializers
 
 * **Extending**
