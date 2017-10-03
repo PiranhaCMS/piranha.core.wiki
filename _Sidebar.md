@@ -19,3 +19,6 @@
 * **Extending**
   * Custom Fields
   * Custom Serializers
+  * Authentication
+  * Storage manager
+  * Caching
