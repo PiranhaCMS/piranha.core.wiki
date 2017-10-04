@@ -1,6 +1,6 @@
 The easiest way to get started is to install the packages from [NuGet](http://nuget.org). As the project is in development there's currently only pre-release packages available which will be updated frequently.
 
-### Piranha
+## Piranha
 
     install-package piranha -pre
 
@@ -17,9 +17,7 @@ This is the core package containing data access, application models and interfac
 * `Markdig (>= 0.13.1)`
 * `Newtonsoft.Json (>= 10.0.3)`
 
-***
-
-### Piranha.AspNetCore
+## Piranha.AspNetCore
 
     install-package piranha.aspnetcore -pre
 
@@ -35,9 +33,7 @@ Middleware and extensions for AspNetCore.
 * `Microsoft.AspNet.Http.Extensions (>= 2.0.0)`
 * `Piranha`
 
-***
-
-### Piranha.AspNetCore.SimpleSecurity
+## Piranha.AspNetCore.SimpleSecurity
 
     install-package piranha.aspnetcore.simplesecurity -pre
 
@@ -53,9 +49,7 @@ Simple security implementation for development and testing.
 * `Microsoft.AspNetCore.Authentication.Cookies (>= 2.0.0)`
 * `Piranha`
 
-***
-
-### Piranha.AttributeBuilder
+## Piranha.AttributeBuilder
 
     install-package piranha.attributebuilder -pre
 
@@ -69,9 +63,7 @@ Package for defining and building page types from attributes. This is the prefer
 
 * `Piranha`
 
-***
-
-### Piranha.Local.FileStorage
+## Piranha.Local.FileStorage
 
     install-package piranha.local.filestorage -pre
 
@@ -85,9 +77,7 @@ Provider for storing uploaded media assets locally on disc together with the web
 
 * `Piranha`
 
-***
-
-### Piranha.Manager
+## Piranha.Manager
 
     install-package piranha.manager -pre
 
