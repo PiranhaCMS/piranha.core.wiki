@@ -1,4 +1,4 @@
-Content types are the definition of how you want to structure your content. It should be structured in way so that it's easy accessible from your application code, but also so that it's easy to understand and maintain by the admin users of the CMS that will add new, and maintain existing content. It's **your** responsibility
+Content types are the definition of how you want to structure your content. It should be structured in way so that it's easy accessible from your application code, but also so that it's easy to understand and maintain by the admin users of the CMS that will add new, and edit existing content. It's **your** responsibility
 when setting up this structure that you do it in a way that helps the website stay alive and current.
 
 To do this you have the following tools to your help.
