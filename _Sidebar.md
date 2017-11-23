@@ -14,7 +14,7 @@
   * [[Content Type Anatomy]]
   * [[Field Types]]
   * [[Page Types]]
-  * Serializers
+  * [[Serializers]]
 
 * **Extending**
   * Custom Fields
