@@ -18,7 +18,7 @@
 * Manager media upload is case sensitive
 * Migrations fails on MSSQL
 * Transaction error on MSSQL when adding a new page
-* Fixed page slug index for multiple sites [#136] (https://github.com/PiranhaCMS/piranha.core/issues/136)
+* Fixed page slug index for multiple sites [#136](https://github.com/PiranhaCMS/piranha.core/issues/136)
 
 ***
 
