@@ -1,4 +1,4 @@
-* [[Alpha Changelog|Alpha-changelog]]
+* [[Changelog|changelog]]
 
 * **Getting started**
   * [[Installing from NuGet]]
