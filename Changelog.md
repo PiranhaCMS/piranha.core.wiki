@@ -1,6 +1,8 @@
 ### 4.0.0-rc1
 **2017-11-27**
 
+With contributions by: [@gyretech](https://github.com/gyretech) & [@filipjansson](https://github.com/filipjansson)
+
 #### Core
 
 * Added more automated tests.
@@ -9,8 +11,8 @@
 
 #### Manager
 
-* Claims based authorization for the different admin features.
-* Auto focus when creating a new media folder.
+* Claims based authorization for the different admin features
+* Auto focus when creating a new media folder
 
 #### Bugfixes
 
