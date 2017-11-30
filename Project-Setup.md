@@ -7,11 +7,10 @@ When configuring the services you should register of the Piranha modules you wan
             config.ModelBinderProviders.Insert(0, new Piranha.Manager.Binders.AbstractModelBinderProvider());
         });
 
-        services.AddPiranhaDb(o => {
-            o.Connection = new SqliteConnection("Filename=./piranha.coreweb.db");
-            o.Migrate = true;
-        });
+        services.AddDbContext<Db>(options =>
+            options.UseSqlite("Filename=./piranha.coreweb.db"));            
         services.AddSingleton<IStorage, FileStorage>();
+        services.AddScoped<IDb, Db>();
         services.AddScoped<IApi, Api>();
         services.AddPiranhaSimpleSecurity(
             new Piranha.AspNetCore.SimpleUser(Piranha.Manager.Permission.All()) {
