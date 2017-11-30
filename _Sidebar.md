@@ -22,3 +22,4 @@
   * Authentication
   * File Storage
   * Caching
+  * Manager views
