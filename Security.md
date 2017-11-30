@@ -1,4 +1,4 @@
-Piranha.Core doesn't really care how your users gets authenticated, whether it's the end users of your application or the administrators accessing the manager interface. Instead Piranha uses the following **claims** to check if what the current user has access to:
+Piranha doesn't really care how your users gets authenticated, whether it's the end users of your application or the administrators accessing the manager interface. Instead Piranha uses the following **claims** to check if what the current user has access to:
 
 ## Core claims
 
