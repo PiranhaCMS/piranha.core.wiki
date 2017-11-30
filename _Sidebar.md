@@ -9,6 +9,7 @@
   * Models & Routing
   * Controllers
   * Views
+  * [[Security]]
 
 * **Content Types**
   * [[Content Type Anatomy]]
