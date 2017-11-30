@@ -18,7 +18,7 @@
   * [[Serializers]]
 
 * **Extending**
-  * Authentication
+  * [[Authentication]]
   * Caching
   * Custom Fields
   * Custom Serializers
