@@ -12,9 +12,9 @@ This is the core package containing data access, application models and interfac
 
 #### References
 
-* `AutoMapper (>= 6.1.1)`
-* `Dapper (>= 1.50.2)`
-* `Markdig (>= 0.13.1)`
+* `AutoMapper (>= 6.2.1)`
+* `Markdig (>= 0.14.6)`
+* `Microsoft.EntityFrameworkCore (>= 2.0.1)`
 * `Newtonsoft.Json (>= 10.0.3)`
 
 ## Piranha.AspNetCore
@@ -29,8 +29,9 @@ Middleware and extensions for AspNetCore.
 
 #### References
 
-* `Microsoft.AspNet.Http (>= 2.0.0)`
-* `Microsoft.AspNet.Http.Extensions (>= 2.0.0)`
+* `Microsoft.AspNet.Http (>= 2.0.1)`
+* `Microsoft.AspNet.Http.Extensions (>= 2.0.1)`
+* `Microsoft.Extensions.Logging.Abstractions (>= 2.0.0)`
 * `Piranha`
 
 ## Piranha.AspNetCore.SimpleSecurity
@@ -45,8 +46,8 @@ Simple security implementation for development and testing.
 
 #### References
 
-* `Microsoft.AspNetCore.Authorization (>= 2.0.0)`
-* `Microsoft.AspNetCore.Authentication.Cookies (>= 2.0.0)`
+* `Microsoft.AspNetCore.Authorization (>= 2.0.1)`
+* `Microsoft.AspNetCore.Authentication.Cookies (>= 2.0.1)`
 * `Piranha`
 
 ## Piranha.AttributeBuilder
@@ -89,10 +90,10 @@ This is the manager interface for working and maintaining CMS data from a web br
 
 #### References
 
-* `Microsoft.AspNetCore (>= 2.0.0)`
-* `Microsoft.AspNetCore.Mvc (>= 2.0.0)`
-* `Microsoft.AspNetCore.Session (>= 2.0.0)`
-* `Microsoft.AspNetCore.StaticFiles (>= 2.0.0)`
+* `Microsoft.AspNetCore (>= 2.0.1)`
+* `Microsoft.AspNetCore.Mvc (>= 2.0.1)`
+* `Microsoft.AspNetCore.Session (>= 2.0.1)`
+* `Microsoft.AspNetCore.StaticFiles (>= 2.0.1)`
 * `Microsoft.Extensions.FileProviders.Embedded (>= 2.0.0)`
 * `Piranha`
 * `Piranha.AspNetCore`
