@@ -26,3 +26,5 @@ Piranha doesn't really care how your users gets authenticated, whether it's the 
 * **SitesDelete** - If the user can delete existing sites
 * **SitesEdit** - If the user can view site details
 * **SitesSave** - If the user can update existing sites
+
+For more information on how to authenticate users, please refer to [[Authentication]].
