@@ -17,9 +17,9 @@
   * [[Serializers]]
 
 * **Extending**
+  * Authentication
+  * Caching
   * Custom Fields
   * Custom Serializers
-  * Authentication
   * File Storage
-  * Caching
   * Manager views
