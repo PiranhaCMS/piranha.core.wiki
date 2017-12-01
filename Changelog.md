@@ -1,3 +1,17 @@
+### 4.0.0
+**2017-12-01**
+
+#### Core
+
+* Converted data layer from Dapper to EF Core
+* Added more unit tests for pages
+
+#### Manager
+
+* Updated logotypes & login screen
+
+***
+
 ### 4.0.0-rc1
 **2017-11-27**
 
