@@ -2,29 +2,29 @@ Piranha doesn't really care how your users gets authenticated, whether it's the 
 
 ## Core claims
 
-* **PagePreview** - If the user is allowed to preview an unpublished page
+* **PiranhaPagePreview** - If the user is allowed to preview an unpublished page
 
 ## Manager claims
 
-* **Admin** - If the user can log into the admin interface
-* **Config** - If the user can view the config page
-* **ConfigEdit** - If the user can update config settings
-* **Media** - If the user can view the media page
-* **MediaAdd** - If the user can upload new media
-* **MediaDelete** - If the user can delete existing media
-* **MediaEdit** - If the user can update existing media
-* **MediaAddFolder** - If the user can add new folders in the media library
-* **MediaDeleteFolder** - If the user can delete existing media folders
-* **Pages** - If the user can view the page structure
-* **PagesAdd** - If the user can add new pages
-* **PagesDelete** - If the user can delete existing pages
-* **PagesEdit** - If the user can view the page details
-* **PagesPublish** - If the user can publish and unpublish pages
-* **PagesSave** - If the user can update existing pages
-* **Sites** - If the user can view the site page
-* **SitesAdd** - If the user can add new sites
-* **SitesDelete** - If the user can delete existing sites
-* **SitesEdit** - If the user can view site details
-* **SitesSave** - If the user can update existing sites
+* **PiranhaAdmin** - If the user can log into the admin interface
+* **PiranhaConfig** - If the user can view the config page
+* **PiranhaConfigEdit** - If the user can update config settings
+* **PiranhaMedia** - If the user can view the media page
+* **PiranhaMediaAdd** - If the user can upload new media
+* **PiranhaMediaDelete** - If the user can delete existing media
+* **PiranhaMediaEdit** - If the user can update existing media
+* **PiranhaMediaAddFolder** - If the user can add new folders in the media library
+* **PiranhaMediaDeleteFolder** - If the user can delete existing media folders
+* **PiranhaPages** - If the user can view the page structure
+* **PiranhaPagesAdd** - If the user can add new pages
+* **PiranhaPagesDelete** - If the user can delete existing pages
+* **PiranhaPagesEdit** - If the user can view the page details
+* **PiranhaPagesPublish** - If the user can publish and unpublish pages
+* **PiranhaPagesSave** - If the user can update existing pages
+* **PiranhaSites** - If the user can view the site page
+* **PiranhaSitesAdd** - If the user can add new sites
+* **PiranhaSitesDelete** - If the user can delete existing sites
+* **PiranhaSitesEdit** - If the user can view site details
+* **PiranhaSitesSave** - If the user can update existing sites
 
 For more information on how to authenticate users, please refer to [[Authentication]].
