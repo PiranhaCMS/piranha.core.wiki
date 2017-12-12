@@ -1,9 +1,21 @@
+### 4.0.2
+**2017-12-12**
+
+### Manager
+
+* Added policy permissions support for menu. [#151](https://github.com/PiranhaCMS/piranha.core/issues/151)
+* Fixed initialization for dynamically inserted HTML-editors. [#152](https://github.com/PiranhaCMS/piranha.core/issues/152)
+
+***
+
 ### 4.0.1
 **2017-12-02**
 
 #### Manager
 
 * Fixed bug in media modal [c5b65aa](https://github.com/PiranhaCMS/piranha.core/commit/c5b65aad9762e144bb9adfad317fa34b7dcf97b6)
+
+***
 
 ### 4.0.0
 **2017-12-01**
