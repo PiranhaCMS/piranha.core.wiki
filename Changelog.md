@@ -1,3 +1,10 @@
+### 4.0.1
+**2017-12-02**
+
+#### Manager
+
+* Fixed bug in media modal [c5b65aa](https://github.com/PiranhaCMS/piranha.core/commit/c5b65aad9762e144bb9adfad317fa34b7dcf97b6)
+
 ### 4.0.0
 **2017-12-01**
 
