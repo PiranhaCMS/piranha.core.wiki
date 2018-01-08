@@ -6,6 +6,7 @@
 
 * **Basics**
   * [[Project Setup]]
+  * [[Middleware]]
   * Models & Routing
   * Controllers
   * Views
