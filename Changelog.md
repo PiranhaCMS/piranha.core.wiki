@@ -1,3 +1,15 @@
+### 4.1.0-beta
+**2017-01-08**
+
+#### Core
+
+* Added document field. [#157](https://github.com/PiranhaCMS/piranha.core/issues/157)
+* Added video field. [#158](https://github.com/PiranhaCMS/piranha.core/issues/158)
+* Added media field. [#159](https://github.com/PiranhaCMS/piranha.core/issues/159)
+* Added post field. [#160](https://github.com/PiranhaCMS/piranha.core/issues/160)
+
+***
+
 ### 4.1.0-alpha1
 **2017-12-31**
 
