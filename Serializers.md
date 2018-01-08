@@ -18,7 +18,7 @@ This method deserializes the given string into the object type of the field valu
 
 ## An example serializer
 
-As an example lets look at the serialized for the standard `ImageField`. This serializer only stores the actual Id of the referenced image in the database as its value.
+As an example lets look at the serializer for the standard `ImageField`. This serializer only stores the actual Id of the referenced image in the database as its value.
 
     public class ImageFieldSerializer : ISerializer
     {        
