@@ -21,6 +21,12 @@ Piranha doesn't really care how your users gets authenticated, whether it's the 
 * **PiranhaPagesEdit** - If the user can view the page details
 * **PiranhaPagesPublish** - If the user can publish and unpublish pages
 * **PiranhaPagesSave** - If the user can update existing pages
+* **PiranhaPosts** - If the user can view posts
+* **PiranhaPostsAdd** - If the user can add new posts
+* **PiranhaPostsDelete** - If the user can delete existing posts
+* **PiranhaPostsEdit** - If the user can view the post details
+* **PiranhaPostsPublish** - If the user can publish and unpublished posts
+* **PiranhaPostsSave** - If the user can update existing posts
 * **PiranhaSites** - If the user can view the site page
 * **PiranhaSitesAdd** - If the user can add new sites
 * **PiranhaSitesDelete** - If the user can delete existing sites
