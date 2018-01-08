@@ -3,6 +3,7 @@ Piranha doesn't really care how your users gets authenticated, whether it's the 
 ## Core claims
 
 * **PiranhaPagePreview** - If the user is allowed to preview an unpublished page
+* **PiranhaPostPreview** - If the user is allowed to preview an unpublished post
 
 ## Manager claims
 
