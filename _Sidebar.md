@@ -15,6 +15,8 @@
   * [[Content Type Anatomy]]
   * [[Field Types]]
   * [[Page Types]]
+  * Blog Page Types
+  * Post Types
   * [[Serializers]]
 
 * **Extending**
