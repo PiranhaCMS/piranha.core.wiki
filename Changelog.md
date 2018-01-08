@@ -4,7 +4,7 @@
 #### Core
 
 * Added category model. [#76](https://github.com/PiranhaCMS/piranha.core/issues/76)
-* Added tag model. [#77](https://github.com/PiranhaCMS/piranha.core/issues/77]
+* Added tag model. [#77](https://github.com/PiranhaCMS/piranha.core/issues/77)
 * Added post model. [#78](https://github.com/PiranhaCMS/piranha.core/issues/78)
 
 #### Manager
