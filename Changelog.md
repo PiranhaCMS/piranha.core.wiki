@@ -1,7 +1,23 @@
+### 4.1.0-alpha1
+**2017-12-31**
+
+#### Core
+
+* Added category model. [#76](https://github.com/PiranhaCMS/piranha.core/issues/76)
+* Added tag model. [#77](https://github.com/PiranhaCMS/piranha.core/issues/77]
+* Added post model. [#78](https://github.com/PiranhaCMS/piranha.core/issues/78)
+
+#### Manager
+
+* Fixed init of dynamically added Editors. [#152](https://github.com/PiranhaCMS/piranha.core/issues/152)
+* Manager menu needs to check claims. [#151](https://github.com/PiranhaCMS/piranha.core/issues/151)
+
+***
+
 ### 4.0.2
 **2017-12-12**
 
-### Manager
+#### Manager
 
 * Added policy permissions support for menu. [#151](https://github.com/PiranhaCMS/piranha.core/issues/151)
 * Fixed initialization for dynamically inserted HTML-editors. [#152](https://github.com/PiranhaCMS/piranha.core/issues/152)
