@@ -1,4 +1,4 @@
-By default, all **field** values are stored as JSON. Although this is very flexible and compatible it's not always the best when trying the get your data searchable in good way in the database. Serializers give you the option to specify how data should saved & loaded from the database for your custom fields.
+By default, all **field** values are stored as `JSON`. Although this is very flexible and compatible it's not always the best when trying the get your data searchable in good way in the database. Serializers give you the option to specify how data should saved & loaded from the database for your custom fields.
 
 ## The ISerializer interface
 
