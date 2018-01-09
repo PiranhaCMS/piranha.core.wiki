@@ -4,22 +4,38 @@ Even though Piranha gives you the simple `app.UsePiranha()`, in some cases you m
 
     app.UsePiranhaArchives();
 
-This adds the middleware that resolves incoming requests for post archives and rewrites the request to the correct controller for the selected Blog page.
+This adds the middleware that resolves incoming requests for `Blog Pages` and rewrites the request to the correct controller for the selected Blog page. The middleware will rewrite requests to the specified route or to `/archive` if no route is specified, with the arguments `id`, `year`, `month` & `page`. To handle this request you `Action` should look like this:
+
+    [Route("archive")]
+    public IActionResult Archive(Guid id, int? year = null, int? month = null, int? page = null) {
+       ...
+    }
 
 ### Pages
 
     app.UsePiranhaPages();
 
-This adds the middleware that tries to resolve an incoming request to the slugs available for the current site.
+This adds the middleware that tries to resolve an incoming request to the slugs available for the current site. The middleware will rewrite requests to the specified route or to `/page` if no route is specified, with the arguments `id` & `startpage`. To handle this request you `Action` should look like this:
+
+    [Route("page")]
+    public IActionResult Page(Guid id, bool startpage) {
+       ...
+    }
 
 ### Posts
 
     app.UsePiranhaPosts();
 
-This adds the middleware that tries to resolve an incoming request to the slugs available for the current site.
+This adds the middleware that tries to resolve an incoming request to the slugs available for the current site. The middleware will rewrite requests to the specified route or to `/post` if no route is specified, with the argument `id`. To handle this request you `Action` should look like this:
+
+    [Route("post")]
+    public IActionResult Post(Guid id) {
+       ...
+    }
+
 
 ### StartPage
 
     app.UsePiranhaStartPage();
 
-Adds the middleware that resolves requests to the site root.
+Adds the middleware that resolves requests to the site root. The request is rewritten the same way as for pages.
