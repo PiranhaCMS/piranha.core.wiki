@@ -15,7 +15,11 @@ This adds the middleware that resolves incoming requests for `Blog Pages` and re
 
     app.UsePiranhaPages();
 
-This adds the middleware that tries to resolve an incoming request to the slugs available for the current site. The middleware will rewrite requests to the specified route or to `/page` if no route is specified, with the arguments `id` & `startpage`. To handle this request your `Action` should look like this:
+This adds the middleware that tries to resolve an incoming request to the slugs available for the current site. It listens to URL's of the following syntax:
+
+    GET /<pageSlug>
+
+The middleware will rewrite requests to the specified route or to `/page` if no route is specified, with the arguments `id` & `startpage`. To handle this request your `Action` should look like this:
 
     [Route("page")]
     public IActionResult Page(Guid id, bool startpage) {
@@ -26,7 +30,11 @@ This adds the middleware that tries to resolve an incoming request to the slugs 
 
     app.UsePiranhaPosts();
 
-This adds the middleware that tries to resolve an incoming request to the slugs available for the current site. The middleware will rewrite requests to the specified route or to `/post` if no route is specified, with the argument `id`. To handle this request your `Action` should look like this:
+This adds the middleware that tries to resolve an incoming request to the slugs available for the current site. It listens to URL's of the following syntax:
+
+    GET /<blogPageSlug>/<postSlug>
+
+The middleware will rewrite requests to the specified route or to `/post` if no route is specified, with the argument `id`. To handle this request your `Action` should look like this:
 
     [Route("post")]
     public IActionResult Post(Guid id) {
