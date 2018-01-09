@@ -8,7 +8,7 @@
   * [[Project Setup]]
   * [[Middleware]]
   * Models & Routing
-  * Controllers
+  * [[Controllers]]
   * Views
   * [[Security]]
 
