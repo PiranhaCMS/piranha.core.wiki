@@ -4,13 +4,13 @@ By default, all **field** values are stored as `JSON`. Although this is very fle
 
 In order to create a serializer you must implement the `ISerializer` interface from the `Piranha.Extend` namespace.
 
-#### Serialize
+### Serialize
 
     string Serialize(object obj)
 
 This method serializes the field value to a string that can be stored in the database.
 
-#### Deserialize
+### Deserialize
 
     object Deserialize(string str)
 
