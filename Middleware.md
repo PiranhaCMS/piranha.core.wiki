@@ -4,7 +4,20 @@ Even though Piranha gives you the simple `app.UsePiranha()`, in some cases you m
 
     app.UsePiranhaArchives();
 
-This adds the middleware that resolves incoming requests for `Blog Pages` and rewrites the request to the correct controller for the selected Blog page. The middleware will rewrite requests to the specified route or to `/archive` if no route is specified, with the arguments `id`, `year`, `month` & `page`. To handle this request your `Action` should look like this:
+This adds the middleware that resolves incoming requests for `Blog Pages` and rewrites the request to the correct controller for the selected Blog page. It listens to URL's of the following syntax:
+
+    GET /<blogPageSlug>/<year?>/<month?>(/page/<pageNum>)?
+
+All parameters are optional except `blogPageSlug`, but the optional paging param must be placed last. Everything after the page number is ignored. This means that the following URL's would be valid:
+
+    /myblog
+    /myblog/page/2
+    /myblog/2018
+    /myblog/2018/page/2
+    /myblog/2018/1
+    /myblog/2018/1/page/2
+
+The middleware will rewrite requests to the specified route or to `/archive` if no route is specified, with the arguments `id`, `year`, `month` & `page`. To handle this request your `Action` should look like this:
 
     [Route("archive")]
     public IActionResult Archive(Guid id, int? year = null, int? month = null, int? page = null) {
