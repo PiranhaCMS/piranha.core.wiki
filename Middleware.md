@@ -46,4 +46,8 @@ The middleware will rewrite requests to the specified route or to `/post` if no 
 
     app.UsePiranhaStartPage();
 
-Adds the middleware that resolves requests to the site root. The request is rewritten the same way as for pages.
+Adds the middleware that resolves requests to the site root. It listens to URL's of the following syntax:
+
+    GET /
+
+The request is rewritten the same way as for pages.
