@@ -1,4 +1,6 @@
-Controllers that handle requests from Piranha does not need any particular base class or attributes. In fact, when the middleware has rewritten the requests it is simply picked up and handled by the underlying web application. A controller serving the entire CMS functionality could be as simple as this:
+Controllers that handle requests from Piranha does **not** need any particular base class or attributes. In fact, when the middleware has rewritten the requests it is simply picked up and handled by the underlying web application. 
+
+A controller serving the entire CMS functionality could be as simple as this:
 
     public class CmsController : Controller
     {
