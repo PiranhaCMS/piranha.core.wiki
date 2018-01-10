@@ -13,14 +13,14 @@ Regions are the top-most level you can use to structure the different pieces of 
 
 The preferred way to define you content types is to use the package `Piranha.AttributeBuilder` which lets you use attributes to markup your models with. The region attribute has the following Properties.
 
-#### Title
+### Title
 
 Optional title to be shown in the manager interface. If this property is left empty the **property name** is used.
 
     [Region(Title = "Main content")]
     public MarkdownField MainContent { get; set; }
 
-#### ListTitle
+### ListTitle
 
 The optional field name of a composite region that should be used when rendering the collapsed list items in the manager interface.
 
@@ -37,21 +37,21 @@ The optional field name of a composite region that should be used when rendering
     [Region(ListTitle = "Title")]
     public IList<MyRegion> Teasers { get; set; }
 
-#### ListPlaceholder
+### ListPlaceholder
 
 Optional text to show when a new list item has been created until it's been saved.
 
     [Region(ListTitle = "Title", ListPlaceholder = "New Teaser")]
     public IList<MyRegion> Teaser { get; set; }
 
-#### ListExpand
+### ListExpand
 
 If the list item should be expandable or if the fields should be shown directly in the list. The default behavior is `true` but it can be useful to set it to `false` if you have a single field region or a very simple list region. The example below will create a list of image fields and show them directly in the list.
 
     [Region(ListExpand = false)]
     public IList<ImageField> Images { get; set; }
 
-#### SortOrder
+### SortOrder
 
 Optional sort order. This can be useful if you want to inherit a base class containing regions and you want to force them into being displayed in a certain way in the manager interface. The default sort order is in the order they are declared in the class.
 
@@ -59,7 +59,7 @@ Optional sort order. This can be useful if you want to inherit a base class cont
 
 Fields hold the actual content of the regions. Fields are also specified on your model classes with attributes. Please note that only fields in a **composite** region need to be marked as fields, field properties that are marked with the `Region` attribute will be handled as a single field region. The field attribute also has some properties for changing its default behavior.
 
-#### Title
+### Title
 
 Optional title to be shown in the manager interface. If this property is left empty the **property name** is used.
 
@@ -71,7 +71,7 @@ Optional title to be shown in the manager interface. If this property is left em
         public TextField Body { get; set; }
     }
 
-#### Options
+### Options
 
 A set of flags defining additional field behavior. At the moment the only flag available is `HalfWidth` which tells the manager interface that the field should only take up 50% of the available space so that another field can be display next to it.
 
