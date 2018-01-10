@@ -1,4 +1,56 @@
-On this page you can see what has happened between the different alpha releases available on NuGet.
+### 4.1.0-beta1
+**2017-01-08**
+
+#### Core
+
+* Added document field. [#157](https://github.com/PiranhaCMS/piranha.core/issues/157)
+* Added video field. [#158](https://github.com/PiranhaCMS/piranha.core/issues/158)
+* Added media field. [#159](https://github.com/PiranhaCMS/piranha.core/issues/159)
+* Added post field. [#160](https://github.com/PiranhaCMS/piranha.core/issues/160)
+
+***
+
+### 4.1.0-alpha1
+**2017-12-31**
+
+#### Core
+
+* Added category model. [#76](https://github.com/PiranhaCMS/piranha.core/issues/76)
+* Added tag model. [#77](https://github.com/PiranhaCMS/piranha.core/issues/77)
+* Added post model. [#78](https://github.com/PiranhaCMS/piranha.core/issues/78)
+
+#### Manager
+
+* Fixed init of dynamically added Editors. [#152](https://github.com/PiranhaCMS/piranha.core/issues/152)
+* Manager menu needs to check claims. [#151](https://github.com/PiranhaCMS/piranha.core/issues/151)
+
+***
+
+### 4.0.0-rc1
+**2017-11-27**
+
+With contributions by: [@gyretech](https://github.com/gyretech) & [@filipjansson](https://github.com/filipjansson)
+
+#### Core
+
+* Added more automated tests.
+* Automatic internal id generation for sites [#135](https://github.com/PiranhaCMS/piranha.core/issues/135)
+* Page routing for multiple sites
+
+#### Manager
+
+* Claims based authorization for the different admin features
+* Auto focus when creating a new media folder
+
+#### Bugfixes
+
+* Manager media preview shows file size in bytes [#123](https://github.com/PiranhaCMS/piranha.core/issues/123)
+* Manager media upload is case sensitive
+* Migrations fails on MSSQL
+* Transaction error on MSSQL when adding a new page
+* Fixed page slug index for multiple sites [#136](https://github.com/PiranhaCMS/piranha.core/issues/136)
+
+***
 
 ### 4.0.0-alpha9
 **2017-08-26**
