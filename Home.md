@@ -1,5 +1,7 @@
 ![piranha.core](http://piranhacms.org/assets/pcms_core_2.png)
 
-## What is Piranha.Core
+## What is Piranha CMS
 
-This is a **completely rewritten** version of Piranha CMS for AspNetCore. The main idea with this new version is to be as lightweight & pluggable as possible while utilizing as much of the new features available in AspNet Core.
+Piranha CMS is a lightweight, cross-platform CMS library for `NetStandard 2.0` & `Entity Framework Core`. It can be used to add CMS functionality to your existing application or to build a new website from scratch. A lot of effort has been put into making an extensible & pluggable architecture that can support different runtime scenarios. 
+
+The old version of Piranha CMS can still be found [here](https://github.com/piranhacms/piranha) and is available on NuGet.
