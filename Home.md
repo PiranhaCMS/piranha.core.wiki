@@ -1,4 +1,4 @@
-![piranha.core](http://piranhacms.org/assets/pcms_core_2.png)
+![piranha.core](http://piranhacms.org/assets/github-logo2.png)
 
 ## What is Piranha CMS
 
