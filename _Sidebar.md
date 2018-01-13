@@ -1,4 +1,5 @@
 * [[Changelog|changelog]]
+* [[Pre-release Changelog]]
 
 * **Getting started**
   * [[Installing from NuGet]]
