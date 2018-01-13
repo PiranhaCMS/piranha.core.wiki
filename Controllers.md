@@ -21,8 +21,10 @@ A controller serving the entire CMS functionality could be as simple as this:
         }
 
         [Route("archive")]
-        public IActionResult Archive(Guid id, int? year = null, int? month = null, int? page = null) {
-            return View(api.Archives.GetById(id, page, year, month));
+        public IActionResult Archive(Guid id, int? year = null, int? month = null, 
+            int? page = null, Guid? category = null) 
+        {
+            return View(api.Archives.GetById(id, page, category, year, month));
         }
     }
 
