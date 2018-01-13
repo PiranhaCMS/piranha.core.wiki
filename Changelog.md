@@ -1,188 +1,52 @@
-### 4.1.0-beta2
-**2017-01-12**
+This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
-#### Core
-
-* Fixed bug with empty collection regions. [#162](https://github.com/PiranhaCMS/piranha.core/issues/162)
-* Added page field. [#163](https://github.com/PiranhaCMS/piranha.core/issues/163)
-
-#### Manager
-* Added custom TinyMCE plugin for Page & Post links. [#153](https://github.com/PiranhaCMS/piranha.core/issues/153)
-* Added sitemap reload after move. [6ede7ac](https://github.com/PiranhaCMS/piranha.core/commit/6ede7acb8f72d495d171d1e546e527b840954777)
-* Prohibited recursive page delete. [83b3176](https://github.com/PiranhaCMS/piranha.core/commit/83b3176124f8b17bad6c5426552d7a37499e5128)
-
-***
-
-### 4.1.0-beta1
-**2017-01-08**
-
-#### Core
-
-* Added document field. [#157](https://github.com/PiranhaCMS/piranha.core/issues/157)
-* Added video field. [#158](https://github.com/PiranhaCMS/piranha.core/issues/158)
-* Added media field. [#159](https://github.com/PiranhaCMS/piranha.core/issues/159)
-* Added post field. [#160](https://github.com/PiranhaCMS/piranha.core/issues/160)
-
-***
-
-### 4.1.0-alpha1
-**2017-12-31**
-
-#### Core
-
-* Added category model. [#76](https://github.com/PiranhaCMS/piranha.core/issues/76)
-* Added tag model. [#77](https://github.com/PiranhaCMS/piranha.core/issues/77)
-* Added post model. [#78](https://github.com/PiranhaCMS/piranha.core/issues/78)
-
-#### Manager
-
-* Fixed init of dynamically added Editors. [#152](https://github.com/PiranhaCMS/piranha.core/issues/152)
-* Manager menu needs to check claims. [#151](https://github.com/PiranhaCMS/piranha.core/issues/151)
-
-***
-
-### 4.0.2
+## Version 4.0.2
 **2017-12-12**
 
-#### Manager
+Intermediate release that addresses the following problems.
+
+### Manager
 
 * Added policy permissions support for menu. [#151](https://github.com/PiranhaCMS/piranha.core/issues/151)
 * Fixed initialization for dynamically inserted HTML-editors. [#152](https://github.com/PiranhaCMS/piranha.core/issues/152)
 
 ***
 
-### 4.0.1
+## Version 4.0.1
 **2017-12-02**
 
-#### Manager
+Intermediate release that addresses the following problems.
+
+### Manager
 
 * Fixed bug in media modal [c5b65aa](https://github.com/PiranhaCMS/piranha.core/commit/c5b65aad9762e144bb9adfad317fa34b7dcf97b6)
 
 ***
 
-### 4.0.0
+## Version 4.0.0
 **2017-12-01**
 
-#### Core
-
-* Converted data layer from Dapper to EF Core
-* Added more unit tests for pages
-
-#### Manager
-
-* Updated logotypes & login screen
-
-***
-
-### 4.0.0-rc1
-**2017-11-27**
+First official release with support for building page based sites.
 
 With contributions by: [@gyretech](https://github.com/gyretech) & [@filipjansson](https://github.com/filipjansson)
 
-#### Core
+### Core
 
-* Added more automated tests.
-* Automatic internal id generation for sites [#135](https://github.com/PiranhaCMS/piranha.core/issues/135)
-* Page routing for multiple sites
+* Completely rewritten for NetStandard 2.0 & EF Core
+* Smart pluggable caching
+* Pluggable file storage
+* SEO-friendly URL’s & meta-data
+* Claims-based admin permissions
 
-#### Manager
+### Content
 
-* Claims based authorization for the different admin features
-* Auto focus when creating a new media folder
+* Templated page types
+* Multiple sites with hostname-based routing
+* HTML and Markdown content
+* Hierarchical media library
 
-#### Bugfixes
+### Manager
 
-* Manager media preview shows file size in bytes [#123](https://github.com/PiranhaCMS/piranha.core/issues/123)
-* Manager media upload is case sensitive
-* Migrations fails on MSSQL
-* Transaction error on MSSQL when adding a new page
-* Fixed page slug index for multiple sites [#136](https://github.com/PiranhaCMS/piranha.core/issues/136)
-
-***
-
-### 4.0.0-alpha9
-**2017-08-26**
-
-* Upgraded to `NetStandard 2.0` [#113](https://github.com/PiranhaCMS/piranha.core/issues/113)
-* Added local TinyMCE & Image dialog. [#84](https://github.com/PiranhaCMS/piranha.core/issues/84)
-* Added support for multiple Page Routes. [#112](https://github.com/PiranhaCMS/piranha.core/issues/112)
-* Added `IApi` to support unit testing. [#103](https://github.com/PiranhaCMS/piranha.core/issues/103)
-* Added media modal upload. [#68](https://github.com/PiranhaCMS/piranha.core/issues/68)
-
-***
-
-### 4.0.0-alpha8
-**2017-08-18**
-
-* Added auth support in the manager. [#82](https://github.com/PiranhaCMS/piranha.core/issues/82)
-* Added config for expanded levels. [#107](https://github.com/PiranhaCMS/piranha.core/issues/107)
-* Added sitemap expand/collapse. [#106](https://github.com/PiranhaCMS/piranha.core/issues/106)
-* Fixed missing caching in media repository.
-
-***
-
-### 4.0.0-alpha7
-**2017-05-23**
-
-* Added manager config views. [#101](https://github.com/PiranhaCMS/piranha.core/issues/101)
-* Added repository support for hierarchical page slugs. [#59](https://github.com/PiranhaCMS/piranha.core/issues/59)
-* Support for custom field serializers. [#100](https://github.com/PiranhaCMS/piranha.core/issues/100)
-* Added caching to the `MediaRepository` [#58](https://github.com/PiranhaCMS/piranha.core/issues/58)
-* Fixed page edit for multiple sites [#99](https://github.com/PiranhaCMS/piranha.core/issues/99)
-* Added delete site to the manager. [#98](https://github.com/PiranhaCMS/piranha.core/issues/98)
-* Added logging to AspNet middleware. [#14](https://github.com/PiranhaCMS/piranha.core/issues/14)
-* Added media asset update from the manager. [#94](https://github.com/PiranhaCMS/piranha.core/issues/94)
-* Fixed attribute builder region sorting. [#88](https://github.com/PiranhaCMS/piranha.core/issues/88)
-* Adjusted media modal. [#93](https://github.com/PiranhaCMS/piranha.core/issues/93)
-* Added CI-build for Linux/Mac OS X.
-* Added Test Coverage.
-* Fixed cache bug in `PageRepository`.
-* Changed Markdown component to [Markdig](https://github.com/lunet-io/markdig).
-
-***
-
-### 4.0.0-alpha6
-**2017-05-02**
-
-* Added HTTP cache for pages. [#83](https://github.com/PiranhaCMS/piranha.core/issues/83)
-* Added support for `MediaTypes`. [#61](https://github.com/PiranhaCMS/piranha.core/issues/61)
-* Added support for non expandable region items. [#87](https://github.com/PiranhaCMS/piranha.core/issues/87)
-* Updated ImageField view with button group.
-* Added Firefox fix for draggable region items. [#81](https://github.com/PiranhaCMS/piranha.core/issues/81)
-* Fixed repository bug for uninitialized region items. [#80](https://github.com/PiranhaCMS/piranha.core/issues/80)
-
-***
-
-### 4.0.0-alpha5
-**2017-04-25**
-
-* Support for collection regions. [#74](https://github.com/PiranhaCMS/piranha.core/issues/74)
-* Support for controlling region list titels.
-* Fixed repository bug not removing old list items.
-* Support for specifying column width for fields in the manager.
-
-***
-
-### 4.0.0-alpha4
-**2017-04-21**
-
-* Fixed manager crash in collection regions. [#73](https://github.com/PiranhaCMS/piranha.core/issues/73)
-* Fixed media upload in Edge. [#72](https://github.com/PiranhaCMS/piranha.core/issues/72)
-* Show all media information in the preview modal. [#65](https://github.com/PiranhaCMS/piranha.core/issues/65)
-* Support for video in the preview modal. [#70](https://github.com/PiranhaCMS/piranha.core/issues/70)
-
-***
-
-### 4.0.0-alpha3
-**2017-04-20**
-
-* Added `FieldOptions` for PageTypes
-* Handling of default site in `SiteRepository`
-* Manager views for Sites.
-
-***
-
-### 4.0.0-alpha1
-**2017-04-19**
-
-First official alpha release.
+* Simple and intuitive interface
+* Responsive down to portrait tablets
+* Extensible
