@@ -1,3 +1,18 @@
+### 4.1.0-beta2
+**2017-01-12**
+
+#### Core
+
+* Fixed bug with empty collection regions. [#162](https://github.com/PiranhaCMS/piranha.core/issues/162)
+* Added page field. [#163](https://github.com/PiranhaCMS/piranha.core/issues/163)
+
+#### Manager
+* Added custom TinyMCE plugin for Page & Post links. [#153](https://github.com/PiranhaCMS/piranha.core/issues/153)
+* Added sitemap reload after move. [6ede7ac](https://github.com/PiranhaCMS/piranha.core/commit/6ede7acb8f72d495d171d1e546e527b840954777)
+* Prohibited recursive page delete. [83b3176](https://github.com/PiranhaCMS/piranha.core/commit/83b3176124f8b17bad6c5426552d7a37499e5128)
+
+***
+
 ### 4.1.0-beta1
 **2017-01-08**
 
