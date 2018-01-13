@@ -1,3 +1,5 @@
+This page contains the complete change log for all of the **pre-releases** for the different versions. For a complete change log of what has been updated between official releases, please refer to [[Changelog]].
+
 ## 4.1.0 Pre-releases
 
 ### 4.1.0-beta2
