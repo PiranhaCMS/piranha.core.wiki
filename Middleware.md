@@ -26,7 +26,9 @@ All parameters are optional except `blogPageSlug`, but the optional paging param
 The middleware will rewrite requests to the specified route or to `/archive` if no route is specified, with the arguments `id`, `year`, `month` & `page`. To handle this request your `Action` should look like this:
 
     [Route("archive")]
-    public IActionResult Archive(Guid id, int? year = null, int? month = null, int? page = null) {
+    public IActionResult Archive(Guid id, int? year = null, int? month = null, 
+        int? page = null, Guid? category = null) 
+    {
        ...
     }
 
