@@ -1,3 +1,5 @@
+## 4.1.0 Pre-releases
+
 ### 4.1.0-beta2
 **2017-01-12**
 
@@ -39,7 +41,7 @@
 * Fixed init of dynamically added Editors. [#152](https://github.com/PiranhaCMS/piranha.core/issues/152)
 * Manager menu needs to check claims. [#151](https://github.com/PiranhaCMS/piranha.core/issues/151)
 
-***
+## 4.0.0 Pre-releases
 
 ### 4.0.0-rc1
 **2017-11-27**
