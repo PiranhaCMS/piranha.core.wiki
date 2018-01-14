@@ -1,5 +1,32 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 4.1.0
+**2018-01-14**
+
+This version adds blogging support with Posts, Categories, Tags and Archive Pages. It also includes some bug fixes & general improvements.
+
+Thanks to [@gyretech](https://github.com/gyretech) for testing and feedback.
+
+### Core
+
+* Added category model. [#76](https://github.com/PiranhaCMS/piranha.core/issues/76)
+* Added tag model. [#77](https://github.com/PiranhaCMS/piranha.core/issues/77)
+* Added post model. [#78](https://github.com/PiranhaCMS/piranha.core/issues/78)
+* Added document field. [#157](https://github.com/PiranhaCMS/piranha.core/issues/157)
+* Added video field. [#158](https://github.com/PiranhaCMS/piranha.core/issues/158)
+* Added media field. [#159](https://github.com/PiranhaCMS/piranha.core/issues/159)
+* Added post field. [#160](https://github.com/PiranhaCMS/piranha.core/issues/160)* Fixed bug with empty collection regions. [#162](https://github.com/PiranhaCMS/piranha.core/issues/162)
+* Added page field. [#163](https://github.com/PiranhaCMS/piranha.core/issues/163)
+* Added archive category filter. [#164](https://github.com/PiranhaCMS/piranha.core/issues/164)
+
+### Manager
+
+* Added custom TinyMCE plugin for Page & Post links. [#153](https://github.com/PiranhaCMS/piranha.core/issues/153)
+* Added sitemap reload after move. [6ede7ac](https://github.com/PiranhaCMS/piranha.core/commit/6ede7acb8f72d495d171d1e546e527b840954777)
+* Prohibited recursive page delete. [83b3176](https://github.com/PiranhaCMS/piranha.core/commit/83b3176124f8b17bad6c5426552d7a37499e5128)
+
+***
+
 ## Version 4.0.2
 **2017-12-12**
 
