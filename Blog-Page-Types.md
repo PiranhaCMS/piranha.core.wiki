@@ -21,6 +21,14 @@ If you only want to load the page without the post archive, you can get it from 
 
     var page = api.Pages.GetById<NewsPage>(id);
 
-## Other Setup 
+To import this page type during your application startup you add the following line to your Configure method.
 
-Setting up routing, meta-data and importing the blog is done in the same way as for normal pages. For more documentation, see [[Page Types]].
+    var builder = new PageTypeBuilder(api)
+        .AddType(typeof(NewsPage));
+    builder.Build();
+
+As you can see the PageTypeAttribute allows you to set the title that will be displayed in the manager interface. If this property is left blank the class name is used.
+
+## Blog Page Routing
+
+Routing for Blog Pages work in the same way as for regular pages except that the default route is `/post`. For more documentation about routing, see [[Page Types]].
