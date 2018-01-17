@@ -31,4 +31,4 @@ As you can see the PageTypeAttribute allows you to set the title that will be di
 
 ## Blog Page Routing
 
-Routing for Blog Pages work in the same way as for regular pages except that the default route is `/post`. For more documentation about routing, see [[Page Types]].
+Routing for Blog Pages work in the same way as for regular pages except that the default route is `/archive`. For more documentation about routing, see [[Page Types]].
