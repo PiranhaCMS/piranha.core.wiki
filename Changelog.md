@@ -1,5 +1,22 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 4.1.1
+**2018-01-22**
+
+Intermediate release that adds some features for blogging to support larger amounts of posts.
+
+### Core
+
+* Added methods for deleting unused categories & posts. [#172](https://github.com/PiranhaCMS/piranha.core/issues/172)
+
+### Manager
+
+* Added support for setting a future publish date for posts. [#170](https://github.com/PiranhaCMS/piranha.core/issues/170)
+* Added post type filter to the blog list. [#168](https://github.com/PiranhaCMS/piranha.core/issues/168)
+* Added category filter to the blog list. [#165](https://github.com/PiranhaCMS/piranha.core/issues/165)
+
+***
+
 ## Version 4.1.0
 **2018-01-14**
 
