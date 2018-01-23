@@ -36,6 +36,12 @@ The Markdown field is for creating formatted text content using Markdown syntax.
 
 The media field has a single value which is a reference to a media file from the Piranha media library.
 
+## Page
+
+`Piranha.Extend.Fields.PageField`
+
+The page field has a single value which is a reference to a page from one of the sites.
+
 ## Post
 
 `Piranha.Extend.Fields.PostField`
