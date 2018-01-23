@@ -2,7 +2,7 @@ The easiest way to get started is to install the packages from [NuGet](http://nu
 
 ## Piranha
 
-    install-package piranha
+    PM> install-package piranha
 
 This is the core package containing data access, application models and interfaces needed to extend the framework. This package is **not** dependent on `AspNet`.
 
@@ -19,7 +19,7 @@ This is the core package containing data access, application models and interfac
 
 ## Piranha.AspNetCore
 
-    install-package piranha.aspnetcore
+    PM> install-package piranha.aspnetcore
 
 Middleware and extensions for AspNetCore.
 
@@ -36,7 +36,7 @@ Middleware and extensions for AspNetCore.
 
 ## Piranha.AspNetCore.SimpleSecurity
 
-    install-package piranha.aspnetcore.simplesecurity
+    PM> install-package piranha.aspnetcore.simplesecurity
 
 Simple security implementation for development and testing.
 
@@ -52,7 +52,7 @@ Simple security implementation for development and testing.
 
 ## Piranha.AttributeBuilder
 
-    install-package piranha.attributebuilder
+    PM> install-package piranha.attributebuilder
 
 Package for defining and building page types from attributes. This is the prefered way to import and synchronize content types.
 
@@ -66,7 +66,7 @@ Package for defining and building page types from attributes. This is the prefer
 
 ## Piranha.Local.FileStorage
 
-    install-package piranha.local.filestorage
+    PM> install-package piranha.local.filestorage
 
 Provider for storing uploaded media assets locally on disc together with the web application.
 
@@ -80,7 +80,7 @@ Provider for storing uploaded media assets locally on disc together with the web
 
 ## Piranha.Manager
 
-    install-package piranha.manager
+    PM> install-package piranha.manager
 
 This is the manager interface for working and maintaining CMS data from a web browser. Built with AspNetCore Mvc & Bootstrap.
 
