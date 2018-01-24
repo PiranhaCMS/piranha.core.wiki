@@ -21,6 +21,12 @@
   * Post Types
   * [[Serializers]]
 
+* **Components**
+  * Simple Security
+  * Memory Caching
+  * Local File Storage
+  * Azure Blob Storage
+
 * **Extending**
   * [[Authentication]]
   * Caching
