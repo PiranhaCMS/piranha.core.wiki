@@ -1,9 +1,20 @@
 This page contains the complete change log for all of the **pre-releases** for the different versions. For a complete change log of what has been updated between official releases, please refer to [[Changelog]].
 
+## 4.2.0 Pre-releases
+
+### 4.2.0-alpha1
+**2018-01-25**
+
+#### Core
+
+* Made IStorage & IStorageSession async. [#109](https://github.com/PiranhaCMS/piranha.core/issues/109)
+* Added support for Azure Blob Storage. [#23](https://github.com/PiranhaCMS/piranha.core/issues/23)
+* Added image scaling & image versions. [#119](https://github.com/PiranhaCMS/piranha.core/issues/119)
+
 ## 4.1.0 Pre-releases
 
 ### 4.1.0-beta2
-**2017-01-12**
+**2018-01-12**
 
 #### Core
 
@@ -18,7 +29,7 @@ This page contains the complete change log for all of the **pre-releases** for t
 ***
 
 ### 4.1.0-beta1
-**2017-01-08**
+**2018-01-08**
 
 #### Core
 
