@@ -2,6 +2,27 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 4.2.0 Pre-releases
 
+### 4.2.0-alpha2
+**2018-02-08**
+
+#### Core
+
+* Added alias model. [#97](https://github.com/PiranhaCMS/piranha.core/issues/97)
+* Added hooks for aliases. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for categories. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for media. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for media folders. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for params. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for sites. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for tags. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Fixed bug in PostRouter for multiple sites. [#181](https://github.com/PiranhaCMS/piranha.core/issues/181)
+
+#### Manager
+
+* Added alias management views. [#97](https://github.com/PiranhaCMS/piranha.core/issues/97)
+
+***
+
 ### 4.2.0-alpha1
 **2018-01-25**
 
