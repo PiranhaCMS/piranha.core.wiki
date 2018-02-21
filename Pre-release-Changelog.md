@@ -2,6 +2,24 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 4.2.0 Pre-releases
 
+### 4.2.0-beta1
+**2018-02-21**
+
+#### Core
+
+* Added sitemap.xml generator. [#150](https://github.com/PiranhaCMS/piranha.core/issues/150)
+* Added basic project template. [#167](https://github.com/PiranhaCMS/piranha.core/issues/167)
+* Fixed so start page router can handle blog pages. [#187](https://github.com/PiranhaCMS/piranha.core/issues/187)
+
+#### Manager
+
+* Fixed format error on post published date. [#183](https://github.com/PiranhaCMS/piranha.core/issues/183)
+* Updated save behavior for posts. [#185](https://github.com/PiranhaCMS/piranha.core/issues/185)
+* Added post search in the blog archive. [#188](https://github.com/PiranhaCMS/piranha.core/issues/188)
+* Added manual publish date for pages. [#189](https://github.com/PiranhaCMS/piranha.core/issues/189)
+
+***
+
 ### 4.2.0-alpha2
 **2018-02-08**
 
