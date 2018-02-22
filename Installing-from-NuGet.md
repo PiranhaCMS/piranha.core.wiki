@@ -64,6 +64,36 @@ Package for defining and building page types from attributes. This is the prefer
 
 * `Piranha`
 
+## Piranha.Azure.BlobStorage
+
+    PM> install-package Piranha.Azure.BlobStorage
+
+Provider for storing uploaded media assets in Azure Blob Storage.
+
+#### Target Framework
+
+* `NetStandard 2.0`
+
+#### References
+
+* `Piranha`
+* `WindowsAzure.Storage` (>= 8.7.0) 
+
+## Piranha.ImageSharp
+
+    PM> install-package Piranha.ImageSharp -pre
+
+Package for scaling image assets using `SixLabors.ImageSharp`. As this dependency is pre-release, so is this package.
+
+#### Target Framework
+
+* `NetStandard 2.0`
+
+#### References
+
+* `Piranha`
+* `SixLabors.ImageSharp` (>= 1.0.0-beta0002) 
+
 ## Piranha.Local.FileStorage
 
     PM> install-package piranha.local.filestorage
