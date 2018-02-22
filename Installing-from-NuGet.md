@@ -1,4 +1,4 @@
-The easiest way to get started is to install the packages from [NuGet](http://nuget.org). As the project is in development there's currently only pre-release packages available which will be updated frequently.
+The easiest way to get started is to install the packages from [NuGet](http://nuget.org). 
 
 ## Piranha
 
