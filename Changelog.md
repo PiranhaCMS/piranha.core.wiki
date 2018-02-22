@@ -1,5 +1,41 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 4.2.0
+**2018-02-22**
+
+This release expands the functionality with more features like alias management, image cropping and more.
+
+### Core
+
+* Added alias model. [#97](https://github.com/PiranhaCMS/piranha.core/issues/97)
+* Added hooks for aliases. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for categories. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for media. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for media folders. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for params. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for sites. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Added hooks for tags. [#105](https://github.com/PiranhaCMS/piranha.core/issues/105)
+* Made IStorage & IStorageSession async. [#109](https://github.com/PiranhaCMS/piranha.core/issues/109)
+* Added image scaling & image versions. [#119](https://github.com/PiranhaCMS/piranha.core/issues/119)
+* Added sitemap.xml generator. [#150](https://github.com/PiranhaCMS/piranha.core/issues/150)
+* Added basic project template. [#167](https://github.com/PiranhaCMS/piranha.core/issues/167)
+* Fixed bug in PostRouter for multiple sites. [#181](https://github.com/PiranhaCMS/piranha.core/issues/181)
+* Fixed so start page router can handle blog pages. [#187](https://github.com/PiranhaCMS/piranha.core/issues/187)
+
+### Azure
+
+* Added support for Azure Blob Storage. [#23](https://github.com/PiranhaCMS/piranha.core/issues/23)
+
+### Manager
+
+* Added alias management views. [#97](https://github.com/PiranhaCMS/piranha.core/issues/97)
+* Fixed format error on post published date. [#183](https://github.com/PiranhaCMS/piranha.core/issues/183)
+* Updated save behavior for posts. [#185](https://github.com/PiranhaCMS/piranha.core/issues/185)
+* Added post search in the blog archive. [#188](https://github.com/PiranhaCMS/piranha.core/issues/188)
+* Added manual publish date for pages. [#189](https://github.com/PiranhaCMS/piranha.core/issues/189)
+
+***
+
 ## Version 4.1.1
 **2018-01-22**
 
