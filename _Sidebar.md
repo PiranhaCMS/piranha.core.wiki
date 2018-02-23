@@ -27,6 +27,7 @@
   * Memory Caching
   * Local File Storage
   * Azure Blob Storage
+  * Image Processing
 
 * **Extending**
   * [[Authentication]]
