@@ -23,7 +23,7 @@
   * [[Serializers]]
 
 * **Components**
-  * Image Processing
+  * [[Image Processing]]
   * Simple Security
   * [[Memory Caching]]
   * Local File Storage
