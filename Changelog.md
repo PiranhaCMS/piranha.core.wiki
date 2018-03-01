@@ -1,5 +1,22 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 4.2.1
+**2018-03-01**
+
+Service release with some bug fixes and minor updates.
+
+### Core
+
+* Blog post URL's are wrong in sitemap.xml. [#196](https://github.com/PiranhaCMS/piranha.core/issues/196)
+* Permalinks are inconsistent. [#197](https://github.com/PiranhaCMS/piranha.core/issues/1967)
+
+### Manager
+
+* Markdown preview doesn't limit image width. [#192](https://github.com/PiranhaCMS/piranha.core/issues/192)
+* Published date format error for pages & posts. [#200](https://github.com/PiranhaCMS/piranha.core/issues/200)
+
+***
+
 ## Version 4.2.0
 **2018-02-22**
 
