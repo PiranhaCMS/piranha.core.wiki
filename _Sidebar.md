@@ -33,6 +33,7 @@
   * [[Authentication]]
   * Caching
   * Custom Fields
+  * Generic Fields
   * Custom Serializers
   * File Storage
   * Manager views
