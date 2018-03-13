@@ -12,7 +12,7 @@ Images can be scaled by calling the MediaRepository.
     var scaledCroppedUrl = api.Media.EnsureVersion(id, width, height);
     var scaledCroppedAsync = await api.Media.EnsureVersionAsync(id, width, height);
 
-Please note that since the `IStorage` & `IStorageSession` interfaces are async, the synchronous versions of the methods are merely **wrappers** around the async versions.
+Please note that since the `IStorage` & `IStorageSession` interfaces are **async**, the synchronous versions of the methods are merely **wrappers** around the async versions.
 
 ## Via the ImageField
 
