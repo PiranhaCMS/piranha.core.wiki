@@ -5,6 +5,8 @@ This page contains the complete change log for all of the **pre-releases** for t
 ### 4.3.0-beta1
 **2018-03-20**
 
+> I unfortunately forgot to update the version displayed on the login screen of the manager interface. This means that even though you have 4.3.0-beta1 installed the UI will say that the version is 4.2.1.
+
 #### Core
 
 * Add Select field. [#56](https://github.com/PiranhaCMS/piranha.core/issues/56)
