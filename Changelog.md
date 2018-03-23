@@ -1,5 +1,36 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## 4.3.0
+**2018-03-23**
+
+General improvements and new content features.
+
+#### Core
+
+* Add Select field. [#56](https://github.com/PiranhaCMS/piranha.core/issues/56)
+* Add support for Generic fields. [#56](https://github.com/PiranhaCMS/piranha.core/issues/56)
+* Split caching into different levels. [#96](https://github.com/PiranhaCMS/piranha.core/issues/96)
+* Allow aliases to point to http:// urls. [#204](https://github.com/PiranhaCMS/piranha.core/issues/204)
+* CDN support for media storage. [#205](https://github.com/PiranhaCMS/piranha.core/issues/205)
+* Allow prefix in hostnames. [#209](https://github.com/PiranhaCMS/piranha.core/issues/209)
+* Store requested SiteId in HttpContext. [#210](https://github.com/PiranhaCMS/piranha.core/issues/210)
+
+#### Manager
+
+* Drag n Drop for moving media assets. [#67](https://github.com/PiranhaCMS/piranha.core/issues/64)
+* Drag and drop media upload. [#67](https://github.com/PiranhaCMS/piranha.core/issues/67)
+* Toolbar for Markdown fields. [#85](https://github.com/PiranhaCMS/piranha.core/issues/85)
+* Suggest alias when changing slugs. [#184](https://github.com/PiranhaCMS/piranha.core/issues/209)
+* Show Page type name in site tree. [#212](https://github.com/PiranhaCMS/piranha.core/issues/212)
+
+#### Bugfixes
+
+* IApi should be injected in middleware Invoke(). [#213](https://github.com/PiranhaCMS/piranha.core/issues/213)
+* Old media isn't removed when updated with new filename. [#218](https://github.com/PiranhaCMS/piranha.core/issues/218)
+* Collection regions not working for posts. [#219](https://github.com/PiranhaCMS/piranha.core/issues/219)
+
+***
+
 ## Version 4.2.1
 **2018-03-01**
 
