@@ -1,5 +1,23 @@
 Even though Piranha gives you the simple `app.UsePiranha()`, in some cases you might want to specify exactly which middleware to include in your application pipeline. To do so, the following extension methods are available.
 
+### Default pipeline
+
+If you call the default `app.UsePiranha()` all of the available middleware is registered in the following order:
+
+* Sites
+* Aliases
+* Pages
+* Posts
+* Archives
+* Startpage
+* Sitemap
+
+### Aliases
+
+    app.UsePiranhaAliases();
+
+This adds the middleware that rewrites incoming requests depending on the current aliases configured in the manager.
+
 ### Archives
 
     app.UsePiranhaArchives();
@@ -62,6 +80,17 @@ The middleware will rewrite requests to the specified route or to `/post` if no 
        ...
     }
 
+### Sites
+
+    app.UsePiranhaSites();
+
+Adds the middleware that resolves the current site requested by the incoming request. This middleware is needed by **all other middleware** that handles incoming requests.
+
+### Sitemap
+
+    app.UsePiranhaSitemap();
+
+Adds the middleware that responds to incoming requests for `/sitemap.xml` and returns a sitemap document.
 
 ### StartPage
 
