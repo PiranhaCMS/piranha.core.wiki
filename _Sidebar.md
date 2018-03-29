@@ -31,7 +31,7 @@
 
 * **Extending**
   * [[Authentication]]
-  * Caching
+  * [[Caching]]
   * [[Custom Fields]]
   * Generic Fields
   * [[Custom Serializers]]
