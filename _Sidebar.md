@@ -20,7 +20,7 @@
   * [[Page Types]]
   * [[Blog Page Types]]
   * Post Types
-  * [[Serializers]]
+  * Serializers
 
 * **Components**
   * [[Image Processing]]
@@ -34,6 +34,6 @@
   * Caching
   * [[Custom Fields]]
   * Generic Fields
-  * Custom Serializers
+  * [[Custom Serializers]]
   * File Storage
   * Manager views
