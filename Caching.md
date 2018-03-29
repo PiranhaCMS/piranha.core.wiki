@@ -1,6 +1,6 @@
 ## Register a cache service
 
-To enable caching you have to register a service for it. The caching service has to implement the `ICache` interface in the `Piranha` namespace. As cache services are global for the application they should be registered as **singletons**. For example, this is how you register the default [[Memory Caching]] in 
+To enable caching you have to register a service for it. The caching service has to implement the `ICache` interface in the `Piranha` namespace. As cache services are global for the application they should be registered as **singletons**. For example, this is how you register the default [[Memory Caching]]: 
 
     public IServiceProvider ConfigureServices(IServiceCollection services) {
         ...
