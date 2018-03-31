@@ -12,7 +12,7 @@ Gets the list item title if this field is used in a collection region.
 
     void Init(IApi api)
 
-nitializes the field for client use. This is called when the field is loaded and is used for loading additional resources. As an example, the `ImageField` loads the `Id` of the referenced image from the database, then when `Init()` is called it loads the referenced media object.
+Initializes the field for client use. This is called when the field is loaded and is used for loading additional resources. As an example, the `ImageField` loads the `Id` of the referenced image from the database, then when `Init()` is called it loads the referenced media object.
 
 ## Create the field
 
