@@ -19,7 +19,7 @@
   * [[Field Types]]
   * [[Page Types]]
   * [[Blog Page Types]]
-  * Post Types
+  * [[Post Types]]
   * Serializers
 
 * **Components**
