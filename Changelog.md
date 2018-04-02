@@ -1,5 +1,17 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## 4.3.1
+**2018-04-02**
+
+Intermediate release with some bug fixes for the manager UI.
+
+#### Manager
+
+* SimpleMDE not initialized correctly in new List Region. [#224](https://github.com/PiranhaCMS/piranha.core/issues/224)
+* Moving list region items sometimes crash. [#225](https://github.com/PiranhaCMS/piranha.core/issues/225)
+
+***
+
 ## 4.3.0
 **2018-03-23**
 
