@@ -8,6 +8,7 @@
 
 * **Basics**
   * [[Project Setup]]
+  * [[Database Providers]]
   * [[Middleware]]
   * Models & Routing
   * [[Controllers]]
