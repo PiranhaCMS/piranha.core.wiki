@@ -5,6 +5,8 @@ This page contains the complete change log for all of the **pre-releases** for t
 ### 5.0.0-alpha1
 **2018-05-16**
 
+> This release contains breaking changes. See #246, #250, #251
+
 #### Core
 
 * Add page/post specific Blocks. [#202](https://github.com/PiranhaCMS/piranha.core/issues/202)
