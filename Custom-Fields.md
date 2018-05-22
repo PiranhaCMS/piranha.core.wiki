@@ -26,11 +26,11 @@ Let's take a look at how a simple string field could be implemented.
     {
         public string Value { get; set; }
 
-        public override string GetTitle() {
+        public string GetTitle() {
             return Value;
         }
 
-        public override void Init(IApi api) {
+        public void Init(IApi api) {
             // Nothing special for this field
         }
     }
