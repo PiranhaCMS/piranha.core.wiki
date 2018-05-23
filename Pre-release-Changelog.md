@@ -2,6 +2,30 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 5.0.0 Pre-releases
 
+### 5.0.0-beta1
+**2018-05-23**
+
+#### Core
+
+* Support for Page Copies. [#252](https://github.com/PiranhaCMS/piranha.core/issues/252)
+* Support for loading content without regions & blocks. [#285](https://github.com/PiranhaCMS/piranha.core/issues/285)
+* Add number Field. [#277](https://github.com/PiranhaCMS/piranha.core/pull/277)
+* Updated slug generation. [278](https://github.com/PiranhaCMS/piranha.core/pull/278)
+* Auto register fields used by content types. [#288](https://github.com/PiranhaCMS/piranha.core/issues/288)
+
+#### Manager
+
+* Added column swap for column blocks. [#281](https://github.com/PiranhaCMS/piranha.core/issues/281)
+* Make scheduled entries more visible. [#283](https://github.com/PiranhaCMS/piranha.core/issues/283)
+
+#### Bugfixes
+
+* Image resize not working in TinyMCE. [#282](https://github.com/PiranhaCMS/piranha.core/issues/282)
+* Identity module migration not working for SQLServer
+* Item sorting not working for List regions.
+
+***
+
 ### 5.0.0-alpha1
 **2018-05-16**
 
