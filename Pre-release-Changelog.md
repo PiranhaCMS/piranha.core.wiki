@@ -7,6 +7,7 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 #### Core
 
+* Added block-based content. [#202](https://github.com/PiranhaCMS/piranha.core/issues/202)
 * Support for Page Copies. [#252](https://github.com/PiranhaCMS/piranha.core/issues/252)
 * Support for loading content without regions & blocks. [#285](https://github.com/PiranhaCMS/piranha.core/issues/285)
 * Add number Field. [#277](https://github.com/PiranhaCMS/piranha.core/pull/277)
