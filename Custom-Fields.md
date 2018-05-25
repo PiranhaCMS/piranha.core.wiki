@@ -21,7 +21,7 @@ Let's take a look at how a simple string field could be implemented.
     using Piranha;
     using Piranha.Extend;
 
-    [Field(Name = "Custom String")]
+    [FieldType(Name = "Custom String")]
     public class CustomStringField : IField
     {
         public string Value { get; set; }
