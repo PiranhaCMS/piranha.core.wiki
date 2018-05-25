@@ -21,6 +21,12 @@ To import this page type during your application startup you add the following l
 
 As you can see the `PageTypeAttribute` allows you to set the **title** that will be displayed in the manager interface. If this property is left blank the class name is used.
 
+## Disable Blocks For Page Types
+
+If you don't want to use the **Block Editor** you can disable this for your Page Type by adding the following to the Attribute.
+
+    [PageType(Title = "Markdown Page", UseBlocks = false)]
+
 ## Page Routing
 
 By default, all page request are rewritten to the route `/page`. Since you want to load different model types for your pages, and often render them by different views you need to specify which route should handle your Page type. Let's say we have a page that also displays a banner on top.
