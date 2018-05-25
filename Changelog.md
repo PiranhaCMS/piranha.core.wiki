@@ -1,6 +1,6 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
-## 4.3.1
+## Version 4.3.1
 **2018-04-02**
 
 Intermediate release with some bug fixes for the manager UI.
@@ -12,7 +12,7 @@ Intermediate release with some bug fixes for the manager UI.
 
 ***
 
-## 4.3.0
+## Version 4.3.0
 **2018-03-23**
 
 General improvements and new content features.
