@@ -1,5 +1,12 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.0.1
+**2018-05-25**
+
+#### Manager
+
+* Fixed so the login page doesn't say `5.0.0-beta1`
+
 ## Version 5.0.0
 **2018-05-25**
 
