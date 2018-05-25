@@ -1,5 +1,46 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.0.0
+**2018-05-25**
+
+> This release contains some minor breaking changes. Application startup needs to be updated to incorporate new services & features. For more information, please refer to [Project Setup](https://github.com/PiranhaCMS/piranha.core/wiki/Project-Setup) in the Wiki.
+
+Big thanks to **[@filipjansson](https://github.com/filipjansson)** and **[@lukethenuke](https://github.com/lukethenuke)** for their contributions.
+
+#### Core
+
+* Added block-based content. [#202](https://github.com/PiranhaCMS/piranha.core/issues/202)
+* Add checkbox field. [#230](https://github.com/PiranhaCMS/piranha.core/issues/230)
+* Add support for custom search queries. [#232](https://github.com/PiranhaCMS/piranha.core/issues/232)
+* Add Hook for slug generation. [#243](https://github.com/PiranhaCMS/piranha.core/issues/243)
+* Add tag filtering for archives. [#246](https://github.com/PiranhaCMS/piranha.core/issues/246)
+* Support DI in field Init(). [#250](https://github.com/PiranhaCMS/piranha.core/issues/250)
+* Rename Piranha.Extend.FieldAttribute. [#251](https://github.com/PiranhaCMS/piranha.core/issues/251)
+* Support for Page Copies. [#252](https://github.com/PiranhaCMS/piranha.core/issues/252)
+* Add security module for AspNetCore Identity. [#271](https://github.com/PiranhaCMS/piranha.core/issues/271)
+* Add number Field. [#277](https://github.com/PiranhaCMS/piranha.core/pull/277)
+* Updated slug generation. [278](https://github.com/PiranhaCMS/piranha.core/pull/278)
+* Support for loading content without regions & blocks. [#285](https://github.com/PiranhaCMS/piranha.core/issues/285)
+* Auto register fields used by content types. [#288](https://github.com/PiranhaCMS/piranha.core/issues/288)
+
+#### Manager
+
+* Add media link to TinyMCE. [#242](https://github.com/PiranhaCMS/piranha.core/issues/242)
+* Add module info to the Manager. [#248](https://github.com/PiranhaCMS/piranha.core/issues/248)
+* Add custom css/js to the Manager. [#273](https://github.com/PiranhaCMS/piranha.core/issues/273)
+* Add font awesome to the Manager. [#275](https://github.com/PiranhaCMS/piranha.core/issues/275)
+* Added column swap for column blocks. [#281](https://github.com/PiranhaCMS/piranha.core/issues/281)
+* Make scheduled entries more visible. [#283](https://github.com/PiranhaCMS/piranha.core/issues/283)
+
+#### Bugfixes
+
+* Sitemap middleware includes unpublished posts. [#195](https://github.com/PiranhaCMS/piranha.core/issues/195)
+* Archive router bug for Razor pages. [#248](https://github.com/PiranhaCMS/piranha.core/issues/248)
+* Requesting a non-existing post should throw 404. [#261](https://github.com/PiranhaCMS/piranha.core/issues/261)
+* Image resize not working in TinyMCE. [#282](https://github.com/PiranhaCMS/piranha.core/issues/282)
+
+***
+
 ## Version 4.3.1
 **2018-04-02**
 
