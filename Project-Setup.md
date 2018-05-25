@@ -1,23 +1,16 @@
 ## Configure the services
 
-When configuring the services you should register of the Piranha modules you want to use. As an example, let's look at the service configuration for the **example** project that uses `SQLite` and  `Piranha.AspNetCore.SimpleSecurity`.
+When configuring the services you should register of the Piranha modules you want to use. As an example, let's look at the service configuration for a project that uses `SQLite` and  `Piranha.AspNetCore.Identity.SQLite`.
 
     public IServiceProvider ConfigureServices(IServiceCollection services) {
         services.AddMvc(config => {
             config.ModelBinderProviders.Insert(0, new Piranha.Manager.Binders.AbstractModelBinderProvider());
         });
 
-        services.AddDbContext<Db>(options =>
-            options.UseSqlite("Filename=./piranha.coreweb.db"));            
-        services.AddSingleton<IStorage, FileStorage>();
-        services.AddScoped<IDb, Db>();
-        services.AddScoped<IApi, Api>();
-        services.AddPiranhaSimpleSecurity(
-            new Piranha.AspNetCore.SimpleUser(Piranha.Manager.Permission.All()) {
-                UserName = "admin",
-                Password = "password"
-            }
-        );
+        services.AddPiranhaFileStorage();
+        services.AddPiranhaImageSharp();
+        services.AddPiranhaEF(options => options.UseSqlite("Filename=./piranha.db"));
+        services.AddPiranhaIdentityWithSeed<IdentitySQLiteDb>(options => options.UseSqlite("Filename=./piranha.db"));
         services.AddPiranhaManager();
 
         return services.BuildServiceProvider();
@@ -43,7 +36,7 @@ Once the services has been configure you initialize the Piranha CMS application.
 
         // Register middleware
         app.UseStaticFiles();
-        app.UsePiranhaSimpleSecurity();
+        app.UseAuthentication();
         app.UsePiranha();
         app.UsePiranhaManager();
         app.UseMvc(routes => {
