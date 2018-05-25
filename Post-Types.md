@@ -19,6 +19,12 @@ To import this post type during your application startup you add the following l
 
 As you can see the `PostTypeAttribute` allows you to set the **title** that will be displayed in the manager interface. If this property is left blank the class name is used.
 
+## Disable Blocks For Post Types
+
+If you don't want to use the **Block Editor** you can disable this for your Post Type by adding the following to the Attribute.
+
+    [PostType(Title = "Blob Post", UseBlocks = false)]
+
 ## Post Routing
 
 By default, all post request are rewritten to the route `/post`. Since you want to load different model types for your posts, and often render them by different views you need to specify which route should handle your Post type. Let's say we have a post that displays an image gallery.
