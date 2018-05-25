@@ -4,13 +4,16 @@ When configuring the services you should register of the Piranha modules you wan
 
     public IServiceProvider ConfigureServices(IServiceCollection services) {
         services.AddMvc(config => {
-            config.ModelBinderProviders.Insert(0, new Piranha.Manager.Binders.AbstractModelBinderProvider());
+            config.ModelBinderProviders.Insert(0, 
+              new Piranha.Manager.Binders.AbstractModelBinderProvider());
         });
 
         services.AddPiranhaFileStorage();
         services.AddPiranhaImageSharp();
-        services.AddPiranhaEF(options => options.UseSqlite("Filename=./piranha.db"));
-        services.AddPiranhaIdentityWithSeed<IdentitySQLiteDb>(options => options.UseSqlite("Filename=./piranha.db"));
+        services.AddPiranhaEF(options => 
+          options.UseSqlite("Filename=./piranha.db"));
+        services.AddPiranhaIdentityWithSeed<IdentitySQLiteDb>(options => 
+          options.UseSqlite("Filename=./piranha.db"));
         services.AddPiranhaManager();
 
         return services.BuildServiceProvider();
