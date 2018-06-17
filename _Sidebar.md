@@ -37,6 +37,7 @@
   * [[Caching]]
   * [[Custom Fields]]
   * [[Generic Fields]]
+  * Custom Blocks
   * [[Custom Serializers]]
   * File Storage
   * Manager views
