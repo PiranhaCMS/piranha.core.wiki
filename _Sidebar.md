@@ -22,6 +22,7 @@
   * [[Page Types]]
   * [[Blog Page Types]]
   * [[Post Types]]
+  * Site Types
   * [[Serializers]]
   * [[Media Files]]
 
