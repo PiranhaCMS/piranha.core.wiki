@@ -29,6 +29,12 @@ To import this page type during your application startup you add the following l
 
 As you can see the PageTypeAttribute allows you to set the title that will be displayed in the manager interface. If this property is left blank the class name is used.
 
+## Disable Blocks For Blog Page Types
+
+If you don't want to use the **Block Editor** you can disable this for your Blog Page Type by adding the following to the Attribute.
+
+    [PageType(Title = "Markdown Page", UseBlocks = false)]
+
 ## Blog Page Routing
 
 Routing for Blog Pages work in the same way as for regular pages except that the default route is `/archive`. For more documentation about routing, see [[Page Types]].
