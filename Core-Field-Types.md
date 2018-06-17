@@ -1,5 +1,11 @@
 The following field types are included in the core package of Piranha.
 
+## Checkbox
+
+`Piranha.Extend.Fields.CheckBoxField`
+
+The CheckBoxField has a single `bool` value. It is displayed as a CheckBox in the manager.
+
 ## Date
 
 `Piranha.Extend.Fields.DateField`
@@ -35,6 +41,12 @@ The Markdown field is for creating formatted text content using Markdown syntax.
 `Piranha.Extend.Fields.MediaField`
 
 The media field has a single value which is a reference to a media file from the Piranha media library.
+
+## Number
+
+`Piranha.Extend.Field.NumberField`
+
+The number field has a single `Int32` value. The field is displayed in the manager as a single line input of the type `number`.
 
 ## Page
 
