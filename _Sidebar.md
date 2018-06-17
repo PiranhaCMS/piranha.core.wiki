@@ -17,8 +17,8 @@
 
 * **Content Types**
   * [[Content Type Anatomy]]
-    * [[Basic Field Types]]
-    * [[Basic Block Types]]
+    * [[Core Field Types]]
+    * [[Core Block Types]]
   * [[Page Types]]
   * [[Blog Page Types]]
   * [[Post Types]]
