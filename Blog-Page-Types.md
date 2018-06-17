@@ -1,4 +1,4 @@
-Blog pages work in the same way as regular pages except that they also function as an archive for posts. Your site can contain **multiple** blog pages, each with its unique set of `Categories`, `Tags` and `Posts`.
+Blog pages work in the same way as regular pages except that they also function as an **Archive** for Posts. Your site can contain **multiple** blog pages, each with its unique set of `Categories`, `Tags` and `Posts`.
 
 If your blog page has the slug `/news`, then the posts for that blog will have the slugs `/news/my-post-slug`. You also get a lot of archive functionality out-of-the-box, read more about that under [[Middleware]].
 
