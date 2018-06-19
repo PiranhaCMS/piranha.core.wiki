@@ -1,5 +1,23 @@
 This page contains the complete change log for all of the **pre-releases** for the different versions. For a complete change log of what has been updated between official releases, please refer to [[Changelog]].
 
+## 5.1.0 Pre-releases
+
+### 5.1.0-alpha1
+**2018-06-19**
+
+> Please note that this version switches from .NET Core and EF Core `2.0` to `2.1`
+
+#### Core
+
+* Support for site-global content. [#295](https://github.com/PiranhaCMS/piranha.core/issues/295)
+* Support multiple file formats in image scaling. [#296](https://github.com/PiranhaCMS/piranha.core/issues/296)
+* Upgrade to .NET Core 2.1 & EF Core 2.1 [#297](https://github.com/PiranhaCMS/piranha.core/issues/297)
+
+#### Manager
+
+* Improve error message on failed login. [#294](https://github.com/PiranhaCMS/piranha.core/issues/294)
+* Improve UX on media fields. [#299](https://github.com/PiranhaCMS/piranha.core/issues/299)
+
 ## 5.0.0 Pre-releases
 
 ### 5.0.0-beta1
