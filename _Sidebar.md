@@ -32,6 +32,7 @@
   * [[Memory Caching]]
   * Local File Storage
   * Azure Blob Storage
+  * HTML Editor
 
 * **Extending**
   * [[Authentication]]
