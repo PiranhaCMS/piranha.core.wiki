@@ -44,5 +44,6 @@
   * [[Generic Fields]]
   * Custom Blocks
   * [[Custom Serializers]]
+  * Hooks
   * File Storage
   * Manager views
