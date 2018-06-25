@@ -26,8 +26,8 @@
     * [[Blog Pages]]
   * [[Post Types]]
   * Site Types
-  * [[Serializers]]
   * [[Media Files]]
+  * [[Serializers]]
 
 * **Components**
   * [[Image Processing]]
