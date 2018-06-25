@@ -1,5 +1,9 @@
 The **Simple Security** implementation is a simple user & authentication manager for development purposes. It does not persist any user data, instead the current user accounts are added into memory on application startup. It is not recommended to use **Simple Security** for production environments.
 
+## Installation
+
+The Simple Security can be installed by adding the NuGet package `Piranha.AspNetCore.SimpleSecurity` to your project.
+
 ## Registering Simple Security
 
 You register Simple Security in `ConfigureServices()` with the following call:
