@@ -16,6 +16,7 @@
   * Models & Routing
   * [[Controllers]]
   * Views
+  * [[Media Files]]
   * [[Security]]
 
 * **Content Types**
@@ -26,7 +27,6 @@
     * [[Blog Pages]]
   * [[Post Types]]
   * Site Types
-  * [[Media Files]]
   * [[Serializers]]
 
 * **Components**
