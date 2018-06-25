@@ -1,5 +1,11 @@
 Piranha has built in support for **scaling** and **cropping** uploaded images on demand. The new image is saved in the configured `storage` so that it can be reused on subsequent requests. To enable image processing you need to register a service that implements `IImageProcessor`, for example the package `Piranha.ImageSharp`.
 
+## Installation
+
+Install the **ImageSharp** implementation of of `IImageProcessor` by adding the NuGet package:
+
+    Piranha.ImageSharp
+
 ## Via the MediaRepository
 
 Images can be scaled by calling the MediaRepository.
