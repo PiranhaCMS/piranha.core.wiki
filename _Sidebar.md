@@ -41,7 +41,7 @@
   * [[Authentication]]
   * [[Caching]]
   * [[Custom Fields]]
-  * [[Generic Fields]]
+    * [[Generic Fields]]
   * Custom Blocks
     * Block Groups
   * [[Custom Serializers]]
