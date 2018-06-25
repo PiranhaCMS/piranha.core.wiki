@@ -20,8 +20,8 @@
 
 * **Content Types**
   * [[Content Type Anatomy]]
-    * [[Core Field Types]]
-    * [[Core Block Types]]
+    * [[Core Fields]]
+    * [[Core Blocks]]
   * [[Page Types]]
   * [[Blog Page Types]]
   * [[Post Types]]
