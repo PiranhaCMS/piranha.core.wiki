@@ -23,7 +23,7 @@
     * [[Core Fields]]
     * [[Core Blocks]]
   * [[Page Types]]
-  * [[Blog Page Types]]
+    * [[Blog Pages]]
   * [[Post Types]]
   * Site Types
   * [[Serializers]]
