@@ -20,4 +20,4 @@ Please note that since memory caching is handled in the memory of the web server
 
 ## Custom caching
 
-To read more about how to implement a custom cache for, please refer to Caching.
+To read more about how to implement a custom cache for, please refer to [[Caching]].
