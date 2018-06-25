@@ -32,6 +32,7 @@
 * **Components**
   * [[Image Processing]]
   * [[Simple Security]]
+  * [[Identity Security]]
   * [[Memory Caching]]
   * Local File Storage
   * Azure Blob Storage
