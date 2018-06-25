@@ -43,6 +43,7 @@
   * [[Custom Fields]]
   * [[Generic Fields]]
   * Custom Blocks
+    * Block Groups
   * [[Custom Serializers]]
   * Hooks
   * File Storage
