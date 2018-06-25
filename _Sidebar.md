@@ -46,5 +46,4 @@
     * Block Groups
   * [[Custom Serializers]]
   * Hooks
-  * File Storage
   * Manager views
