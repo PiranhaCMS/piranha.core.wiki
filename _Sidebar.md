@@ -5,9 +5,9 @@
   * [[Project Template|Using the Project Template]]
   * [[Installing from NuGet]]
   * [[Installing from GitHub]]
+  * [[Project Setup]]
 
 * **Basics**
-  * [[Project Setup]]
   * [[Database Providers]]
     * SQLite
     * SQLServer
