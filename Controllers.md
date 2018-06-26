@@ -44,6 +44,7 @@ A controller serving the entire CMS functionality with **dynamic** models. could
 In many cases you might want to have different routes for different page & post types which can load **typed models**, for example:
 
     [Route("blogpost")]
-    public IActionResult BlogPost(Guid id) {
+    public IActionResult BlogPost(Guid id) 
+    {
         return View(api.Posts.GetById<BlogPost>(id));
     }
