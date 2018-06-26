@@ -34,7 +34,7 @@
   * [[Simple Security]]
   * Identity Security
   * [[Memory Caching]]
-  * Local File Storage
+  * [[Local File Storage]]
   * Azure Blob Storage
   * HTML Editor
 
