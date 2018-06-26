@@ -2,8 +2,10 @@
 
 When configuring the services you should register of the Piranha modules you want to use. As an example, let's look at the service configuration for a project that uses `SQLite` and  `Piranha.AspNetCore.Identity.SQLite`.
 
-    public IServiceProvider ConfigureServices(IServiceCollection services) {
-        services.AddMvc(config => {
+    public IServiceProvider ConfigureServices(IServiceCollection services) 
+    {
+        services.AddMvc(config => 
+        {
             config.ModelBinderProviders.Insert(0, 
                 new Piranha.Manager.Binders.AbstractModelBinderProvider());
         });
@@ -23,7 +25,8 @@ When configuring the services you should register of the Piranha modules you wan
 
 Once the services has been configure you initialize the Piranha CMS application. Let's again look at how it's done in the example project. Please note that generic AspNetCore setup has been omitted.
 
-    public void Configure(IApplicationBuilder app, IHostingEnvironment env, IServiceProvider services) {
+    public void Configure(IApplicationBuilder app, IHostingEnvironment env, IServiceProvider services) 
+    {
         ...
 
         // Initialize Piranha
@@ -42,7 +45,8 @@ Once the services has been configure you initialize the Piranha CMS application.
         app.UseAuthentication();
         app.UsePiranha();
         app.UsePiranhaManager();
-        app.UseMvc(routes => {
+        app.UseMvc(routes => 
+        {
             ...
         });
 
