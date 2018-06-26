@@ -1,5 +1,7 @@
 To be able to upload media-files to Piranha you need to use some kind of file storage. The `FileStorage` stores uploaded media on disk together with the web application, therefor it does not work well for web farms or clustered environments.
 
+Uploaded media files are stored in `~/wwwroot/uploads/`.
+
 ## Installation
 
 The File Storage can be installed by adding the NuGet package:
