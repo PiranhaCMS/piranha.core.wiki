@@ -2,6 +2,21 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 5.1.0 Pre-releases
 
+### 5.1.0-alpha2
+**2018-06-28**
+
+#### Core
+
+* Add support for Block Groups. [#291](https://github.com/PiranhaCMS/piranha.core/issues/291)
+
+#### Manager
+
+* Show Block icon and name on hover. [#303](https://github.com/PiranhaCMS/piranha.core/issues/303)
+* Visual placeholders for empty HTML blocks. [#307](https://github.com/PiranhaCMS/piranha.core/issues/307)
+* Set new Block dialog position depending on screen position. [#318](https://github.com/PiranhaCMS/piranha.core/issues/318)
+
+***
+
 ### 5.1.0-alpha1
 **2018-06-19**
 
