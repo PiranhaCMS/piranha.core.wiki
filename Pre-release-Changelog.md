@@ -2,6 +2,23 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 5.1.0 Pre-releases
 
+### 5.1.1-beta1
+**2018-07-07**
+
+#### Core
+
+* Add support for "unlisted" block types. [#324](https://github.com/PiranhaCMS/piranha.core/issues/324)
+
+#### Manager
+
+* Change Page & Post edit to save via Ajax. [#292](https://github.com/PiranhaCMS/piranha.core/issues/292)
+
+#### Bugfixes
+
+* Adding blog post to not saved draft of a new archive causes exception. [#321](https://github.com/PiranhaCMS/piranha.core/issues/321)
+
+***
+
 ### 5.1.0-alpha2
 **2018-06-28**
 
