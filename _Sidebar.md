@@ -43,7 +43,7 @@
   * [[Caching]]
   * [[Custom Fields]]
     * [[Generic Fields]]
-  * Custom Blocks
+  * [[Custom Blocks]]
     * Block Groups
   * [[Custom Serializers]]
   * Hooks
