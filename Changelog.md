@@ -1,11 +1,43 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.1.0
+**2018-07-10**
+
+> Please note that this version switches from AspNetCore and EF Core `2.0` to `2.1.1`
+
+#### Core
+
+* Add support for Block Groups. [#291](https://github.com/PiranhaCMS/piranha.core/issues/291)
+* Support for site-global content. [#295](https://github.com/PiranhaCMS/piranha.core/issues/295)
+* Support multiple file formats in image scaling. [#296](https://github.com/PiranhaCMS/piranha.core/issues/296)
+* Upgrade to .NET Core 2.1.1 & EF Core 2.1.1 [#297](https://github.com/PiranhaCMS/piranha.core/issues/297)
+* Added MySQL support for Identity. [#298](https://github.com/PiranhaCMS/piranha.core/pull/298)
+
+#### Manager
+
+* Change Page & Post edit to save via Ajax. [#292](https://github.com/PiranhaCMS/piranha.core/issues/292)
+* Improve error message on failed login. [#294](https://github.com/PiranhaCMS/piranha.core/issues/294)
+* Improve UX on media fields. [#299](https://github.com/PiranhaCMS/piranha.core/issues/299)
+* Show Block icon and name on hover. [#303](https://github.com/PiranhaCMS/piranha.core/issues/303)
+* Visual placeholders for empty HTML blocks. [#307](https://github.com/PiranhaCMS/piranha.core/issues/307)
+* Set new Block dialog position depending on screen position. [#318](https://github.com/PiranhaCMS/piranha.core/issues/318)
+* Add support for "unlisted" block types. [#324](https://github.com/PiranhaCMS/piranha.core/issues/324)
+* Add ApplicationService to simplify application development. [#333](https://github.com/PiranhaCMS/piranha.core/issues/333)
+
+#### Bugfixes
+
+* Adding blog post to not saved draft of a new archive causes exception. [#321](https://github.com/PiranhaCMS/piranha.core/issues/321)
+
+***
+
 ## Version 5.0.1
 **2018-05-25**
 
 #### Manager
 
 * Fixed so the login page doesn't say `5.0.0-beta1`
+
+***
 
 ## Version 5.0.0
 **2018-05-25**
