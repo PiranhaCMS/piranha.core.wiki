@@ -2,23 +2,18 @@ Blocks are content pieces that the Administrators can use when designing the con
 
 ## Create the Block
 
-As an example, let's take a look at how the two column HTML block is implemented.
+As an example, let's take a look at how the Quote block is implemented.
 
     using Piranha.Extend;
     using Piranha.Extend.Fields;
 
-    [BlockType(Name = "Two Cols", Category = "Content", Icon = "fas fa-columns")]
-    public class HtmlColumnBlock : Block
+    [BlockType(Name = "Quote", Category = "Content", Icon = "fas fa-quote-right")]
+    public class QuoteBlock : Block
     {
         /// <summary>
-        /// Gets/sets the first column.
+        /// Gets/sets the text body.
         /// </summary>
-        public HtmlField Column1 { get; set; }
-
-        /// <summary>
-        /// Gets/sets the second column.
-        /// </summary>
-        public HtmlField Column2 { get; set; }
+        public TextField Body { get; set; }
     }
 
 ## BlockType Attribute
@@ -64,40 +59,23 @@ The manager interface is based on EditorTemplates for each block. All views for 
 
     ~/Areas/Manager/Views/Shared/EditorTemplates
 
-with the same name as the block class, in this example it should be named HtmlColumnBlock.cshtml.
+with the same name as the block class, in this example it should be named QuoteBlock.cshtml.
 
-    @model Piranha.Extend.Blocks.HtmlColumnBlock
+    @model Piranha.Extend.Blocks.QuoteBlock
     @{
         var prefix = Html.ViewData.TemplateInfo.HtmlFieldPrefix
             .Replace("[", "_").Replace("]", "_").Replace(".", "_");    
-        var isEmpty1 = string.IsNullOrWhiteSpace(Model.Column1.Value);
-        var isEmpty2 = string.IsNullOrWhiteSpace(Model.Column2.Value);
     }
 
-    @Html.HiddenFor(m => m.Column1.Value, "")
-    @Html.HiddenFor(m => m.Column2.Value, "")
-    <div class="block-extras">
-        <button class="btn btn-secondary btn-sm block-html-swap">
-            <span class="fas fa-exchange-alt"></span>
-        </button>
-    </div>
-    <div class="row">
-        <div class="col-sm-6">
-            <div id="Editor_@Guid.NewGuid()" class="block-editor content-preview editor-area @(isEmpty1 ? "empty" : "check-empty")" data-id="@(prefix)_Column1_Value">
-                @if (!string.IsNullOrWhiteSpace(Model.Column1.Value)) {
-                    @Html.Raw(Model.Column1.Value)
+    @Html.HiddenFor(m => m.Body.Value, "")
+    <div class="content-preview">
+        <blockquote>
+            <div class="editor-area" contenteditable="true" data-id="@(prefix)_Body_Value">
+                @if (!string.IsNullOrWhiteSpace(Model.Body.Value)) {
+                    @Html.Raw(Model.Body.Value)
                 } else {
-                    <p></p>
+                    <text>&nbsp;</text>
                 }
             </div>
-        </div>
-        <div class="col-sm-6">
-            <div id="Editor_@Guid.NewGuid()" class="block-editor content-preview editor-area @(isEmpty2 ? "empty" : "check-empty")" data-id="@(prefix)_Column2_Value">
-                @if (!string.IsNullOrWhiteSpace(Model.Column2.Value)) {
-                    @Html.Raw(Model.Column2.Value)
-                } else {
-                    <p></p>
-                }
-            </div>
-        </div>
+        </blockquote>
     </div>
