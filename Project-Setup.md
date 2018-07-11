@@ -10,6 +10,7 @@ When configuring the services you should register of the Piranha modules you wan
                 new Piranha.Manager.Binders.AbstractModelBinderProvider());
         });
 
+        services.AddPiranhaApplication();
         services.AddPiranhaFileStorage();
         services.AddPiranhaImageSharp();
         services.AddPiranhaEF(options => 
