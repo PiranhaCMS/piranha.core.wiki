@@ -5,6 +5,19 @@ This page contains all updates made between **official** releases. For informati
 
 > Please note that this version switches from AspNetCore and EF Core `2.0` to `2.1.1`
 
+### Upgrading
+
+A new service component have been added to hold information for the request context, such as current `Site`, `Sitemap` and other info. After upgrading you **must** add this service in your `Startup.cs`:
+
+    public IServiceProvider ConfigureServices(IServiceCollection services)
+    {
+        ...
+
+        services.AddPiranhaApplication();
+
+        ...
+    }
+
 #### Core
 
 * Add support for Block Groups. [#291](https://github.com/PiranhaCMS/piranha.core/issues/291)
