@@ -18,7 +18,7 @@ A new service component have been added to hold information for the request cont
         ...
     }
 
-To gain access to the new features in your **views**, add the following in your `_ViewImports.cshtml`:
+To access the new features in your **views**, add the following in your `_ViewImports.cshtml`:
 
     @inject Piranha.AspNetCore.Services.IApplicationService WebApp
 
