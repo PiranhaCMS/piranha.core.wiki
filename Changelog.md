@@ -18,6 +18,10 @@ A new service component have been added to hold information for the request cont
         ...
     }
 
+To gain access to the new features in your **views**, add the following in your `_ViewImports.cshtml`:
+
+    @inject Piranha.AspNetCore.Services.IApplicationService WebApp
+
 #### Core
 
 * Add support for Block Groups. [#291](https://github.com/PiranhaCMS/piranha.core/issues/291)
