@@ -7,7 +7,7 @@ This page contains all updates made between **official** releases. For informati
 
 ### Upgrading
 
-A new service component have been added to hold information for the request context, such as current `Site`, `Sitemap` and other info. After upgrading you **must** add this service in your `Startup.cs`:
+A new service component have been added to hold information for the request context, such as current `Site`, `Sitemap` and other info. After upgrading you **must** add this service in your `Startup.cs`.
 
     public IServiceProvider ConfigureServices(IServiceCollection services)
     {
@@ -18,7 +18,7 @@ A new service component have been added to hold information for the request cont
         ...
     }
 
-To access the new features in your **views**, add the following in your `_ViewImports.cshtml`:
+To access the new features in your **views**, add the following in your `_ViewImports.cshtml`.
 
     @inject Piranha.AspNetCore.Services.IApplicationService WebApp
 
