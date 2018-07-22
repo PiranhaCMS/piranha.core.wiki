@@ -16,6 +16,7 @@
   * Models & Routing
   * [[Controllers]]
   * Views
+  * [[Application Service]]
   * [[Media Files]]
   * [[Security]]
 
