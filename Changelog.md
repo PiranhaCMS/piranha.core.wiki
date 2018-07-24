@@ -1,5 +1,17 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.1.1
+**2018-07-24**
+
+#### Bugfixes
+
+* Bug in Sitemap Caching. [#337](https://github.com/PiranhaCMS/piranha.core/issues/337)
+* After changing sort order wrong site is loaded. [#346](https://github.com/PiranhaCMS/piranha.core/issues/346)
+* Problem adding pages with multiple sites. [#347](https://github.com/PiranhaCMS/piranha.core/issues/347)
+* Meta description limitations not updated. [#349](https://github.com/PiranhaCMS/piranha.core/issues/349)
+
+***
+
 ## Version 5.1.0
 **2018-07-10**
 
