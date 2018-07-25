@@ -2,22 +2,26 @@ When adding custom **blocks**, **fields** or even complete **views** to the Mana
 
 ## Adding Stylesheets
 
-    public void Configure(IApplicationBuilder app, IHostingEnvironment env, IServiceProvider services)
+    public void Configure(IApplicationBuilder app, IHostingEnvironment env, 
+        IServiceProvider services)
     {
         ...
 
-        Piranha.App.Modules.Get<Piranha.Manager.Module>().Styles.Add("~/assets/css/mystyles.css");
+        Piranha.App.Modules.Get<Piranha.Manager.Module>()
+            .Styles.Add("~/assets/css/mystyles.css");
 
         ...
     }
 
 ## Adding Javascripts
 
-    public void Configure(IApplicationBuilder app, IHostingEnvironment env, IServiceProvider services)
+    public void Configure(IApplicationBuilder app, IHostingEnvironment env,
+        IServiceProvider services)
     {
         ...
 
-        Piranha.App.Modules.Get<Piranha.Manager.Module>().Scripts.Add("~/assets/js/myscripts.js");
+        Piranha.App.Modules.Get<Piranha.Manager.Module>()
+            .Scripts.Add("~/assets/js/myscripts.js");
 
         ...
     }
