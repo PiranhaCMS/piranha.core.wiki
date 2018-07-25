@@ -48,5 +48,5 @@
     * Block Groups
   * [[Custom Serializers]]
   * Hooks
-  * Manager Resources
+  * [[Manager Resources]]
   * Manager Views
