@@ -3,8 +3,6 @@ when setting up this structure that you do it in a way that helps the website st
 
 ### Content Types
 
-![Content Layout](http://piranhacms.org/content/img/content.png)
-
 The different Content Types in Piranha CMS are:
 
 * Pages
