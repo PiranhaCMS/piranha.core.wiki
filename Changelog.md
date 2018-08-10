@@ -1,5 +1,24 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.1.2
+**2018-08-10**
+
+> Please note that the HTML-editor initialization has been updated due to the new Ajax save. If you have a custom TinyMCE setup in your project, make sure you add the following lines to your TinyMCE init:
+
+    setup: function (editor) {
+        editor.on('change', function () {
+            editor.save();
+        });
+    }
+
+#### Bugfixes
+
+* Missing Content Type for `Sitemap.xml`. [#350](https://github.com/PiranhaCMS/piranha.core/issues/350)
+* EF Migration error on Npgsql. [#352](https://github.com/PiranhaCMS/piranha.core/issues/352)
+* Bug when saving static HTML fields in the manager. [#358](https://github.com/PiranhaCMS/piranha.core/issues/358)
+
+***
+
 ## Version 5.1.1
 **2018-07-24**
 
