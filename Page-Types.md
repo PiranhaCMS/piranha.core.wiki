@@ -1,6 +1,13 @@
+***
+
+**For general information of the different rules & components available when defining content types, please refer to [[Content Type Anatomy]].**
+
+***
+
 Page types are the content templates for your pages. Remember that this does not necessarily mean that all pages of the same Page type has to be rendered the same way, it simply means that they contain the same fields.
 
 The preferred way of importing Page types is by using the `Piranha.AttributeBuilder` package. With this package you can directly mark your **Page models** with the Attributes needed.
+
 
 ## Defining A Page Type
 
