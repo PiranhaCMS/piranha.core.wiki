@@ -1,3 +1,9 @@
+***
+
+**For general information of the different rules & components available when defining content types, please refer to [[Content Type Anatomy]].**
+
+***
+
 Post types are the content templates for your posts. Remember that this does not necessarily mean that all posts of the same Post type has to be rendered the same way, it simply means that they contain the same fields.
 
 ## Defining A Post Type
