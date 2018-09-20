@@ -63,6 +63,33 @@ Regions are the top-most level you can use to structure the different pieces of 
 * A composite region made up of several fields
 * A sortable collection of both of the above.
 
+### Single Field Regions
+
+When defining single field regions, the field type **must** be referenced directly from the Content Model. The deserializer **does not** support custom objects with a single field.
+
+#### Correct Implementation
+
+    [PageType]
+    public class MyPage : Page<MyPage>
+    {
+        [Region]
+        public HtmlField Body { get; set; }
+    }
+
+#### Incorrect Implementation
+
+    public class MyBody
+    {
+        [Field]
+        public HtmlField Body { get; set; }
+    }
+
+    public class MyPage : Page<MyPage>
+    {
+        [Region]
+        public MyBody HtmlBody { get; set; }
+    }
+
 The preferred way to define you content types is to use the package `Piranha.AttributeBuilder` which lets you use attributes to markup your models with. The region attribute has the following Properties.
 
 ### Title
