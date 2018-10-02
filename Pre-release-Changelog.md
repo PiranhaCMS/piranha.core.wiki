@@ -1,5 +1,33 @@
 This page contains the complete change log for all of the **pre-releases** for the different versions. For a complete change log of what has been updated between official releases, please refer to [[Changelog]].
 
+## 5.2.0 Pre-releases
+
+### 5.2.0-beta1
+**2018-10-02**
+
+#### Core
+
+* Page redirects in sitemap for better SEO. [#340](https://github.com/PiranhaCMS/piranha.core/issues/340)
+* Remove IApi from ContentTypeBuilder. [#363](https://github.com/PiranhaCMS/piranha.core/issues/363)
+* Keep all Content Types in memory. [#369](https://github.com/PiranhaCMS/piranha.core/issues/369)
+* Add placeholder option for fields. [#370](https://github.com/PiranhaCMS/piranha.core/issues/370)
+* Add support for async `Init()` on Fields. [#374](https://github.com/PiranhaCMS/piranha.core/issues/374)
+* Adding information text for a region. [#388](https://github.com/PiranhaCMS/piranha.core/issues/388)
+* Rename BlogPage to ArchivePage. [#391](https://github.com/PiranhaCMS/piranha.core/issues/391)
+
+#### Manager
+
+* Implement BrowserLink for live updated preview. [#287](https://github.com/PiranhaCMS/piranha.core/issues/287)
+* Change Login Logo via Manager / Config. [#359](https://github.com/PiranhaCMS/piranha.core/issues/359)
+* Ability to filter the manager media list. [#360](https://github.com/PiranhaCMS/piranha.core/issues/360)
+* Add possibility to inject partials into the manager. [#373](https://github.com/PiranhaCMS/piranha.core/issues/373)
+
+#### Bugfixes
+
+* Markdown Fields not saved on first click. [#392](https://github.com/PiranhaCMS/piranha.core/issues/392)
+
+***
+
 ## 5.1.0 Pre-releases
 
 ### 5.1.1-beta1
