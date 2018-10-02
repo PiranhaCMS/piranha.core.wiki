@@ -5,6 +5,8 @@ This page contains the complete change log for all of the **pre-releases** for t
 ### 5.2.0-beta1
 **2018-10-02**
 
+> When installing this beta, please install version `5.2.0-beta1-1` of `Piranha.Manager` as the package reference for `SignalR` was missing in the first version of the package.
+
 #### Core
 
 * Page redirects in sitemap for better SEO. [#340](https://github.com/PiranhaCMS/piranha.core/issues/340)
