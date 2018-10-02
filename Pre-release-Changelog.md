@@ -19,7 +19,7 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 #### Manager
 
-* Implement BrowserLink for live updated preview. [#287](https://github.com/PiranhaCMS/piranha.core/issues/287)
+* BrowserLink for live updated preview. [#287](https://github.com/PiranhaCMS/piranha.core/issues/287)
 * Change Login Logo via Manager / Config. [#359](https://github.com/PiranhaCMS/piranha.core/issues/359)
 * Ability to filter the manager media list. [#360](https://github.com/PiranhaCMS/piranha.core/issues/360)
 * Add possibility to inject partials into the manager. [#373](https://github.com/PiranhaCMS/piranha.core/issues/373)
