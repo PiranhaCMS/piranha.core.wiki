@@ -2,6 +2,28 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 5.2.0 Pre-releases
 
+### 5.2.0-beta2
+**2018-10-10**
+
+#### Core
+
+* Extension method for adding Mem Cache. [#398](https://github.com/PiranhaCMS/piranha.core/issues/398)
+* Extension method for adding Blob Storage. [#399](https://github.com/PiranhaCMS/piranha.core/issues/399)
+
+#### Manager
+
+* Make buttons fixed for Page & Post edit [#393](https://github.com/PiranhaCMS/piranha.core/issues/393)
+* Fix button layout for Post & Page field. [#395](https://github.com/PiranhaCMS/piranha.core/issues/395)
+
+#### Bugfixes
+
+* Cannot add hyperlink to image in HTML editor. #343 [#343](https://github.com/PiranhaCMS/piranha.core/issues/343)
+* Raw SQL in migration breaks in MySQL. [#375](https://github.com/PiranhaCMS/piranha.core/issues/375)
+* 24 hour time format in manager date picker? [#394](https://github.com/PiranhaCMS/piranha.core/issues/394)
+* Can't remove last block from Page. [#396](https://github.com/PiranhaCMS/piranha.core/issues/396)
+
+***
+
 ### 5.2.0-beta1
 **2018-10-02**
 
