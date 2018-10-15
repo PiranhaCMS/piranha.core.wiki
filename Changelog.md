@@ -1,5 +1,42 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.2.0
+**2018-10-15**
+
+#### Core
+
+* Page redirects in sitemap for better SEO. [#340](https://github.com/PiranhaCMS/piranha.core/issues/340)
+* Remove IApi from ContentTypeBuilder. [#363](https://github.com/PiranhaCMS/piranha.core/issues/363)
+* Keep all Content Types in memory. [#369](https://github.com/PiranhaCMS/piranha.core/issues/369)
+* Add placeholder option for fields. [#370](https://github.com/PiranhaCMS/piranha.core/issues/370)
+* Add support for async `Init()` on Fields. [#374](https://github.com/PiranhaCMS/piranha.core/issues/374)
+* Adding information text for a region. [#388](https://github.com/PiranhaCMS/piranha.core/issues/388)
+* Rename BlogPage to ArchivePage. [#391](https://github.com/PiranhaCMS/piranha.core/issues/391)
+* Extension method for adding Mem Cache. [#398](https://github.com/PiranhaCMS/piranha.core/issues/398)
+* Extension method for adding Blob Storage. [#399](https://github.com/PiranhaCMS/piranha.core/issues/399)
+
+#### Manager
+
+* BrowserLink for live updated preview. [#287](https://github.com/PiranhaCMS/piranha.core/issues/287)
+* Better support for multiple sites. [#351](https://github.com/PiranhaCMS/piranha.core/issues/351)
+* Change Login Logo via Manager / Config. [#359](https://github.com/PiranhaCMS/piranha.core/issues/359)
+* Ability to filter the manager media list. [#360](https://github.com/PiranhaCMS/piranha.core/issues/360)
+* Add possibility to inject partials into the manager. [#373](https://github.com/PiranhaCMS/piranha.core/issues/373)
+* Make buttons fixed for Page & Post edit. [#393](https://github.com/PiranhaCMS/piranha.core/issues/393)
+* Fix button layout for Post & Page field. [#395](https://github.com/PiranhaCMS/piranha.core/issues/395)
+* Post link dialog doesn't support multiple sites. [#405](https://github.com/PiranhaCMS/piranha.core/issues/405)
+* Display group icon instead of placeholder icon. [#402](https://github.com/PiranhaCMS/piranha.core/issues/402)
+
+#### Bugfixes
+
+* Cannot add hyperlink to image in HTML editor. #343 [#343](https://github.com/PiranhaCMS/piranha.core/issues/343)
+* Raw SQL in migration breaks in MySQL. [#375](https://github.com/PiranhaCMS/piranha.core/issues/375)
+* Markdown Fields not saved on first click. [#392](https://github.com/PiranhaCMS/piranha.core/issues/392)
+* 24 hour time format in manager date picker? [#394](https://github.com/PiranhaCMS/piranha.core/issues/394)
+* Can't remove last block from Page. [#396](https://github.com/PiranhaCMS/piranha.core/issues/396)
+
+***
+
 ## Version 5.1.2
 **2018-08-10**
 
