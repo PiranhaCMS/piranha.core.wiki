@@ -1,5 +1,17 @@
 This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.2.1
+**2018-10-17**
+
+> This is primarily a security update to address the Denial of Service vulnerability in `AspNetCore 2.1`. For more information regarding this, please read Microsofts official announcement at https://github.com/dotnet/announcements/issues/67. This release is updated to the latest packages and .NET Core `2.1.5`.
+
+#### Core
+
+* Add Site Global Last Modified. [#407](https://github.com/PiranhaCMS/piranha.core/issues/407)
+* Upgrade AspNetCore to the latest version. [#408](https://github.com/PiranhaCMS/piranha.core/issues/408)
+
+***
+
 ## Version 5.2.0
 **2018-10-15**
 
