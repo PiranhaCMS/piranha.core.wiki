@@ -1,4 +1,4 @@
-This page contains all updates made between **official** releases. For information about what's been updated between pre-releases, please refer to [[Pre-release Changelog]].
+This page contains all updates in the **official** releases. For information about what's been updated in pre-releases, please refer to [[Pre-release Changelog]].
 
 ## Version 5.2.1
 **2018-10-17**
