@@ -15,6 +15,8 @@ This page contains all updates made between **official** releases. For informati
 ## Version 5.2.0
 **2018-10-15**
 
+Big thanks to **[@Talagozis](https://github.com/Talagozis)** for his contribution.
+
 #### Core
 
 * Page redirects in sitemap for better SEO. [#340](https://github.com/PiranhaCMS/piranha.core/issues/340)
