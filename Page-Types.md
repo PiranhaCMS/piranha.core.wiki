@@ -16,7 +16,7 @@ Here's a simple example of a page with a single `MarkdownField` as content.
     [PageType(Title = "Markdown Page")]
     public class MarkdownPage : Page<MarkdownPage>
     {
-        [Region(Title = "Main Content")
+        [Region(Title = "Main Content")]
         public MarkdownField Body { get; set; }
     }
 
