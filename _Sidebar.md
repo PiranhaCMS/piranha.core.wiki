@@ -2,7 +2,6 @@
 * [[Pre-release Changelog]]
 
 * **Getting started**
-  * [[Project Template|Using the Project Template]]
   * [[Installing from NuGet]]
   * [[Installing from GitHub]]
   * [[Project Setup]]
