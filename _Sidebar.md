@@ -2,7 +2,6 @@
 * [[Pre-release Changelog]]
 
 * **Basics**
-  * [[Controllers]]
   * [[Security]]
 
 * **Content Types**
