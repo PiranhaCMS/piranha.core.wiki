@@ -10,7 +10,6 @@
   * [[Serializers]]
 
 * **Components**
-  * [[Image Processing]]
   * [[Simple Security]]
   * [[Local File Storage]]
 
