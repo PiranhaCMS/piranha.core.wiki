@@ -2,16 +2,7 @@
 * [[Pre-release Changelog]]
 
 * **Basics**
-  * [[Database Providers]]
-    * SQLite
-    * SQLServer
-    * MySQL
-  * [[Middleware]]
-  * Models & Routing
   * [[Controllers]]
-  * Views
-  * [[Application Service]]
-  * [[Media Files]]
   * [[Security]]
 
 * **Content Types**
