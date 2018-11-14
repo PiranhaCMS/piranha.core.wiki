@@ -20,4 +20,3 @@
     * [[Generic Fields]]
   * [[Custom Blocks]]
   * [[Custom Serializers]]
-  * [[Manager Resources]]
