@@ -10,7 +10,6 @@
   * [[Serializers]]
 
 * **Components**
-  * [[Simple Security]]
   * [[Local File Storage]]
 
 * **Extending**
