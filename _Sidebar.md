@@ -6,13 +6,7 @@
   * [[Security]]
 
 * **Content Types**
-  * [[Content Type Anatomy]]
-    * [[Core Fields]]
-    * [[Core Blocks]]
-  * [[Page Types]]
-    * [[Blog Pages]]
-  * [[Post Types]]
-  * Site Types
+  * [[Blog Pages]]
   * [[Serializers]]
 
 * **Components**
