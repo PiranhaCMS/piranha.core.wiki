@@ -1,11 +1,6 @@
 * [[Changelog|changelog]]
 * [[Pre-release Changelog]]
 
-* **Getting started**
-  * [[Installing from NuGet]]
-  * [[Installing from GitHub]]
-  * [[Project Setup]]
-
 * **Basics**
   * [[Database Providers]]
     * SQLite
