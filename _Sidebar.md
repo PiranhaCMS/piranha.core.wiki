@@ -16,4 +16,3 @@
   * [[Custom Fields]]
     * [[Generic Fields]]
   * [[Custom Blocks]]
-  * [[Custom Serializers]]
