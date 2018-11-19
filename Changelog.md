@@ -1,5 +1,35 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.3.0
+**2018-11-19**
+
+Big thanks to **[@filipjansson](https://github.com/filipjansson)**, **[@Talagozis](https://github.com/Talagozis)**, **[@MCNorthwood](https://github.com/MCNorthwood)**, **[@DraagrenKirneh](https://github.com/DraagrenKirneh)** and **[@be4i](https://github.com/be4i)** for their contributions.
+
+#### Core
+
+* Mobile Friendly Hamburger menu. [#302](https://github.com/PiranhaCMS/piranha.core/issues/302)
+* Culture / Language Support on Site level. [#308](https://github.com/PiranhaCMS/piranha.core/issues/308)
+* Add config to FileStorage extension method. [#422](https://github.com/PiranhaCMS/piranha.core/pull/422)
+
+#### Manager
+
+* Document media preview. [#69](https://github.com/PiranhaCMS/piranha.core/issues/69)
+* Default block template. [#411](https://github.com/PiranhaCMS/piranha.core/pull/411)
+* Improve add user email field. [#412](https://github.com/PiranhaCMS/piranha.core/pull/412)
+* Add loading animation to AJAX actions on Manager. [#413](https://github.com/PiranhaCMS/piranha.core/issues/413)
+* Tooltip support. [#414](https://github.com/PiranhaCMS/piranha.core/issues/414)
+* Allow HTML in region descriptions. [#415](https://github.com/PiranhaCMS/piranha.core/issues/415)
+* Don't show inner HTML in link dialog. [#419](https://github.com/PiranhaCMS/piranha.core/issues/419)
+
+#### Bugfixes
+
+* Published post from unpublished archive page is accessible. [#323](https://github.com/PiranhaCMS/piranha.core/issues/323)
+* Updating image-link in the HTML-editor. [#420](https://github.com/PiranhaCMS/piranha.core/issues/420)
+* Pdfs show last image viewed in modal. [#421](https://github.com/PiranhaCMS/piranha.core/issues/421)
+* Fix hardcoded item title for single field list regions [#435](https://github.com/PiranhaCMS/piranha.core/pull/435)
+
+***
+
 ## Version 5.2.1
 **2018-10-17**
 
