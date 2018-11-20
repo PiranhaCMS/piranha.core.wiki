@@ -8,9 +8,6 @@
   * [[Blog Pages]]
   * [[Serializers]]
 
-* **Components**
-  * [[Local File Storage]]
-
 * **Extending**
   * [[Authentication]]
   * [[Custom Fields]]
