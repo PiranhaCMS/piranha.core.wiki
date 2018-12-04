@@ -7,6 +7,5 @@
 
 * **Extending**
   * [[Authentication]]
-  * [[Custom Fields]]
-    * [[Generic Fields]]
+  * [[Generic Fields]]
   * [[Custom Blocks]]
