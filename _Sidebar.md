@@ -3,7 +3,6 @@
 
 * **Content Types**
   * [[Blog Pages]]
-  * [[Serializers]]
 
 * **Extending**
   * [[Authentication]]
