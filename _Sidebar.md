@@ -1,9 +1,6 @@
 * [[Changelog|changelog]]
 * [[Pre-release Changelog]]
 
-* **Basics**
-  * [[Security]]
-
 * **Content Types**
   * [[Blog Pages]]
   * [[Serializers]]
