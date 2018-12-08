@@ -1,5 +1,23 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.3.1
+**2018-12-08**
+
+Service release containing some minor bug fixes and updates on routing in multiple site scenarios.
+
+#### Core
+
+* Redesign how sites are fetched from hostname. [#449](https://github.com/PiranhaCMS/piranha.core/issues/449)
+
+#### Bugfixes
+
+* Routing with Two Different Sites. [#437](https://github.com/PiranhaCMS/piranha.core/issues/437)
+* Adding a region to page is not backward-compatible. [#446](https://github.com/PiranhaCMS/piranha.core/issues/446)
+* Api is always null in ApplicationService. [#447](https://github.com/PiranhaCMS/piranha.core/pull/447)
+* The DateField EditorTemplate renders with different format than expected. [#451](https://github.com/PiranhaCMS/piranha.core/issues/451)
+
+***
+
 ## Version 5.3.0
 **2018-11-19**
 
