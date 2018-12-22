@@ -5,5 +5,4 @@
   * [[Blog Pages]]
 
 * **Extending**
-  * [[Authentication]]
   * [[Custom Blocks]]
