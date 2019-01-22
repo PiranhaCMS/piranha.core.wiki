@@ -4,5 +4,3 @@
 * **Content Types**
   * [[Blog Pages]]
 
-* **Extending**
-  * [[Custom Blocks]]
