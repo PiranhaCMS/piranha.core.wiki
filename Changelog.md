@@ -1,7 +1,18 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
 ## Version 5.3.1
+**2019-02-16**
+
+`Piranha.Azure.BlobStorage`
+
+* Replaced `WindowsAzure.Storage` with `Microsoft.Azure.Storage.Blob`. [#487](https://github.com/PiranhaCMS/piranha.core/pull/487)
+* Create BlobStorage with connection string. [#491](https://github.com/PiranhaCMS/piranha.core/issues/491)
+
+***
+
 **2018-12-08**
+
+`Piranha`, `Piranha.AspNetCore`, `Piranha.Manager`
 
 Service release containing some minor bug fixes and updates on routing in multiple site scenarios.
 
