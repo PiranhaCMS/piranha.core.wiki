@@ -1,5 +1,27 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 5.4.0
+**2019-03-01**
+
+#### Core
+
+* Added support for `IDistributedCache`. [#249](https://github.com/PiranhaCMS/piranha.core/issues/249)
+* Added support for `IMemoryCache`. [#482](https://github.com/PiranhaCMS/piranha.core/issues/482)
+* Upgraded `ImageSharp` to beta6. [#492](https://github.com/PiranhaCMS/piranha.core/issues/482)
+
+#### Manager
+
+* Updated `Piranha.Manager` to `Razor Class Library`. [#527](https://github.com/PiranhaCMS/piranha.core/issues/527)
+* Updated `Piranha.AspNetCore.Identity` to `Razor Class Library`. [#527](https://github.com/PiranhaCMS/piranha.core/issues/527)
+
+#### Bugfixes
+
+* When uploading media, file extensions is case sensitive. [#483](https://github.com/PiranhaCMS/piranha.core/issues/483)
+* Delete role is missing from `AspNetCore.Identity`. [#525](https://github.com/PiranhaCMS/piranha.core/issues/525)
+* Last role assignment on each row is not saved. [#526](https://github.com/PiranhaCMS/piranha.core/issues/526)
+
+***
+
 ## Version 5.3.1
 **2019-02-16**
 
