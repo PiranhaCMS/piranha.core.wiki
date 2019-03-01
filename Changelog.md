@@ -3,7 +3,7 @@ This page contains all updates in the **official** releases. For information abo
 ## Version 5.4.0
 **2019-03-01**
 
-> Please note that `Piranha.Cache.MemCache` has been renamed to `Piranha.Cache.SimpleCache`. Update your code to reflect the changes, or update it to use either `Piranha.Cache.MemoryCache` or `Piranha.Cache.DistributedCache`. To use the new cache services you must also **register a cache service** implementing the current interface.
+> Note that `Piranha.Cache.MemCache` has been renamed to `Piranha.Cache.SimpleCache`. Update your code to reflect the changes, or update it to use either `Piranha.Cache.MemoryCache` or `Piranha.Cache.DistributedCache`. To use the new cache services you must also **register a cache service** implementing the current interface.
 
 #### Core
 
