@@ -1,5 +1,41 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 6.0.0
+**2019-03-31**
+
+### Entity Framework Core
+
+> As of `6.0` all data mappings for Entity Framework Core as been moved into the new package `Piranha.Data.EF`. To ensure backwards compatibility, make sure you include this package into your project.
+
+### Fully Async Pipeline
+
+> As of `6.0` the entire application pipeline and all all `Api` metods are now async. To ensure backwards compatibility for sync code, make sure you include the package `Piranha.Extensions.Sync`.
+
+#### Core
+
+* Make API async. [#102](https://github.com/PiranhaCMS/piranha.core/issues/102)
+* Optimize queries for large sets of non cached data. [#198](https://github.com/PiranhaCMS/piranha.core/issues/198)
+* Add VideoBlock. [#458](https://github.com/PiranhaCMS/piranha.core/issues/458)
+* Async Pipeline. [#478](https://github.com/PiranhaCMS/piranha.core/issues/478)
+* Add hooks for content models. [#513](https://github.com/PiranhaCMS/piranha.core/issues/513)
+* Add block type to serialized JSON. [#518](https://github.com/PiranhaCMS/piranha.core/issues/518)
+* Multiple Blocks with Archive listing slow down page. [#519](https://github.com/PiranhaCMS/piranha.core/issues/519)
+* MemoryCaches should clone object on Get. [#522](https://github.com/PiranhaCMS/piranha.core/issues/522)
+* Items on BlockGroup does not get serialized to JSON. [#543](https://github.com/PiranhaCMS/piranha.core/issues/543)
+
+#### Manager
+
+* Add allowed PostTypes to Archive page. [#276](https://github.com/PiranhaCMS/piranha.core/issues/276)
+* Add item count on media folders. [#484](https://github.com/PiranhaCMS/piranha.core/issues/484)
+* Restrict so that not empty media folders can't be deleted. [#485](https://github.com/PiranhaCMS/piranha.core/issues/485)
+
+#### Bugfixes
+
+* Recalculating block indexes is missing some attributes. [#450](https://github.com/PiranhaCMS/piranha.core/issues/450)
+* Placeholder does not get printed for Posts & Sites. [#552](https://github.com/PiranhaCMS/piranha.core/issues/552)
+
+***
+
 ## Version 5.4.0
 **2019-03-01**
 
