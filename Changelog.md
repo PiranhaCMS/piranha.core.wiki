@@ -9,7 +9,7 @@ This page contains all updates in the **official** releases. For information abo
 
 ### Fully Async Pipeline
 
-> As of `6.0` the entire application pipeline and all all `Api` metods are now async. To ensure backwards compatibility for sync code, make sure you include the package `Piranha.Extensions.Sync`.
+> As of `6.0` the entire application pipeline and all all `Api` metods are now async. To ensure backwards compatibility for sync code, make sure you include the package `Piranha.Extensions.Sync`, however it is of course our recommendation that all code should be migrated to use the async methods.
 
 ### Archive Service
 
