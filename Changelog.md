@@ -22,6 +22,15 @@ This page contains all updates in the **official** releases. For information abo
     var model = await _api.Pages.GetByIdAsync<MyArchivePage>(...);
     model.Archive = await _api.Archives.GetByIdAsync(...);
 
+### Taxonomies
+
+> The `TagService` and `CategoryService` has been removed to simplify repository implementation for `NoSql` databases. Methods for getting these taxonomies can now be found in the `PostService`
+
+    api.Posts.GetAllCategoriesAsync
+    api.Posts.GetCategoryBySlugAsync
+    api.Posts.GetAllTagsAsync
+    api.Posts.GetTagBySlugAsync
+
 #### Core
 
 * Make API async. [#102](https://github.com/PiranhaCMS/piranha.core/issues/102)
