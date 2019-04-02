@@ -1,5 +1,18 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 6.0.1
+**2019-04-02**
+
+`Piranha`, `Piranha.Data.EF`, `Piranha.Manager`
+
+#### Bugfixes
+
+* Sitemap cache is not clear when publishing a drafted page. [#555](https://github.com/PiranhaCMS/piranha.core/issues/555)
+* Items on BlockGroup still not gets serialized. [#558](https://github.com/PiranhaCMS/piranha.core/issues/558)
+* IsUnlisted is ignored on the first add-block on a post. [#559](https://github.com/PiranhaCMS/piranha.core/issues/559)
+
+***
+
 ## Version 6.0.0
 **2019-03-31**
 
