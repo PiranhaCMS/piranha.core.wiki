@@ -1,5 +1,14 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 6.0.2
+**2019-04-03**
+
+`Piranha.Manager`
+
+> By mistake outdated `.css` and `.js` files where bundled with the manager causing the `ImageBlock` and `VideoBlock` to behave incorrectly.
+
+***
+
 ## Version 6.0.1
 **2019-04-02**
 
