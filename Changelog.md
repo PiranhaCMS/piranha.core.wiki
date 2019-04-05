@@ -35,7 +35,7 @@ This page contains all updates in the **official** releases. For information abo
 
 ### Archive Service
 
-> Methods in the `ArchiveService` has been revised to allow loading just the posts without the containing page. Exiting code must be updated from making one call to making two separate calls, one for te page itself, and a second one for the post archive.
+> Methods in the `ArchiveService` has been revised to allow loading just the posts without the containing page. Existing code must be updated from making one call to making two separate calls, one for te page itself, and a second one for the post archive.
 
     // Old code
     var model = _api.Archives.GetById<MyArchivePage>(...);
