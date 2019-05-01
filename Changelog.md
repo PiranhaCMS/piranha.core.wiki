@@ -1,5 +1,34 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 6.1.0
+**2019-05-01**
+
+#### Core
+
+* DisplayTemplate missing in example for VideoBlock. [#548](https://github.com/PiranhaCMS/piranha.core/issues/548)
+* Null-checking a PageField causes a NullReferenceException. [#572](https://github.com/PiranhaCMS/piranha.core/issues/572)
+* Full caching still causes repeated SQL queries. [#574](https://github.com/PiranhaCMS/piranha.core/issues/574)
+* Add interfaces for all services exposed in the Api. [#576](https://github.com/PiranhaCMS/piranha.core/issues/576)
+* Archive page returns 404 when request URL has trailing slash. [#580](https://github.com/PiranhaCMS/piranha.core/issues/580)
+* SimpleCache should use ConcurrentDictionary. [#583](https://github.com/PiranhaCMS/piranha.core/issues/583)
+* Aliases are cached only if found. [#587](https://github.com/PiranhaCMS/piranha.core/issues/587)
+
+#### Manager
+
+* Manager ajax urls when deployed to virtual directory. [#372](https://github.com/PiranhaCMS/piranha.core/issues/372)
+* Media folders do not take in account other folders as items. [#565](https://github.com/PiranhaCMS/piranha.core/issues/565)
+* Using Manager Login - ReturnUrl in LoginModel is always null. [#579](https://github.com/PiranhaCMS/piranha.core/issues/579)
+* Blocks without Custom Editor Templates / Checkbox Field Serialization. [#585](https://github.com/PiranhaCMS/piranha.core/issues/585)
+* Hide menu group when no item is visible. [#593](https://github.com/PiranhaCMS/piranha.core/issues/593)
+
+#### Bugfixes
+
+* Publish/unpublish content does not reflect when CacheLevel=Full. [#568](https://github.com/PiranhaCMS/piranha.core/issues/568)
+* GetSitemap in for EF does not take scheduled pages into account. [#569](https://github.com/PiranhaCMS/piranha.core/issues/569)
+* Items on a BlockGroup does not gets serialized on posts. [#577](https://github.com/PiranhaCMS/piranha.core/issues/577)
+
+***
+
 ## Version 6.0.2
 **2019-04-03**
 
