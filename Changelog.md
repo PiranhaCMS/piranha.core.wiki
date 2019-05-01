@@ -3,6 +3,8 @@ This page contains all updates in the **official** releases. For information abo
 ## Version 6.1.0
 **2019-05-01**
 
+> Starting with this version all project templates have been merged into a single package `Piranha.Templates`. This is to simplify setup on your local development machine and make sure you get all future templates as well when updating this package.
+
 #### Core
 
 * DisplayTemplate missing in example for VideoBlock. [#548](https://github.com/PiranhaCMS/piranha.core/issues/548)
