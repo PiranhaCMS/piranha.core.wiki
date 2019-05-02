@@ -33,19 +33,17 @@ Big thanks to **[@i-love-code](https://github.com/i-love-code)** and **[@stefano
 
 ***
 
-## Version 6.0.2
+### Version 6.0 - Service Release 2
 **2019-04-03**
 
-`Piranha.Manager`
+`Piranha.Manager 6.0.2`
 
 > By mistake outdated `.css` and `.js` files where bundled with the manager causing the `ImageBlock` and `VideoBlock` to behave incorrectly.
 
-***
-
-## Version 6.0.1
+### Version 6.0 - Service Release 1
 **2019-04-02**
 
-`Piranha`, `Piranha.Data.EF`, `Piranha.Manager`
+`Piranha 6.0.1`, `Piranha.Data.EF 6.0.1`, `Piranha.Manager 6.0.1`
 
 #### Bugfixes
 
@@ -135,19 +133,18 @@ Big thanks to **[@i-love-code](https://github.com/i-love-code)** and **[@stefano
 
 ***
 
-## Version 5.3.1
+### Version 5.3 - Service Release 2
 **2019-02-16**
 
-`Piranha.Azure.BlobStorage`
+`Piranha.Azure.BlobStorage 5.3.1`
 
 * Replaced `WindowsAzure.Storage` with `Microsoft.Azure.Storage.Blob`. [#487](https://github.com/PiranhaCMS/piranha.core/pull/487)
 * Create BlobStorage with connection string. [#491](https://github.com/PiranhaCMS/piranha.core/issues/491)
 
-***
-
+### Version 5.3 - Service Release 1
 **2018-12-08**
 
-`Piranha`, `Piranha.AspNetCore`, `Piranha.Manager`
+`Piranha 5.3.1`, `Piranha.AspNetCore 5.3.1`, `Piranha.Manager 5.3.1`
 
 Service release containing some minor bug fixes and updates on routing in multiple site scenarios.
 
