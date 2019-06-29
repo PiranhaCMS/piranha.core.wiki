@@ -1,5 +1,31 @@
 This page contains the complete change log for all of the **pre-releases** for the different versions. For a complete change log of what has been updated between official releases, please refer to [[Changelog]].
 
+## 7.0.0 Pre-releases
+
+### 7.0.0-alpha1
+**2019-06-29**
+
+> This is the first alpha for `7.0`. The main part of this version is of course the brand new manager interface that has been redesigned using `Razor Pages`, `Api Controllers` and `Vue.js`. Although this is not the complete version and some features are missing (like post & site content management) we encourage everyone who has a lot of custom fields and blocks to try out the new version in a new branch to start upgrading your custom components to the new technology stack.
+
+#### Core
+
+* Archive service doesn't populate category/tag. [#620](https://github.com/PiranhaCMS/piranha.core/issues/620)
+* Updated posts are not purged from cache. [#603](https://github.com/PiranhaCMS/piranha.core/issues/603)
+* Save drafts of already published content. [#622](https://github.com/PiranhaCMS/piranha.core/issues/622)
+* Null checks of fields. [#692](https://github.com/PiranhaCMS/piranha.core/issues/692)
+
+#### Manager
+
+* Move texts to resources for translation. [#39](https://github.com/PiranhaCMS/piranha.core/issues/39)
+* Media card/gallery view. [#62](https://github.com/PiranhaCMS/piranha.core/issues/62)
+* Update font awesome. [#406](https://github.com/PiranhaCMS/piranha.core/issues/406)
+* New manager interface. [#460](https://github.com/PiranhaCMS/piranha.core/issues/460)
+* Horizontal block groups. [#599](https://github.com/PiranhaCMS/piranha.core/issues/599)
+* Possibility to collapse all blocks. [#613](https://github.com/PiranhaCMS/piranha.core/issues/613)
+* Description on fields. [#621](https://github.com/PiranhaCMS/piranha.core/issues/621)
+* Documents displayed as videos in media. [#629](https://github.com/PiranhaCMS/piranha.core/issues/629)
+* Page ordering past depth of 5. [#636](https://github.com/PiranhaCMS/piranha.core/issues/636)
+
 ## 5.3.0 Pre-releases
 
 ### 5.3.0-beta1
