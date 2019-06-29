@@ -26,6 +26,8 @@ This page contains the complete change log for all of the **pre-releases** for t
 * Documents displayed as videos in media. [#629](https://github.com/PiranhaCMS/piranha.core/issues/629)
 * Page ordering past depth of 5. [#636](https://github.com/PiranhaCMS/piranha.core/issues/636)
 
+***
+
 ## 5.3.0 Pre-releases
 
 ### 5.3.0-beta1
