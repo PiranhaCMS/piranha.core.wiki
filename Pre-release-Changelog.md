@@ -5,7 +5,7 @@ This page contains the complete change log for all of the **pre-releases** for t
 ### 7.0.0-alpha1
 **2019-06-29**
 
-> This is the first alpha for `7.0`. The main part of this version is of course the brand new manager interface that has been redesigned using `Razor Pages`, `Api Controllers` and `Vue.js`. Although this is not the complete version and some features are missing (like post & site content management) we encourage everyone who has a lot of custom fields and blocks to try out the new version in a new branch to start upgrading your custom components to the new technology stack.
+> This is the first alpha for `7.0`. The main part of this version is of course the brand new manager interface that has been redesigned using `Razor Pages`, `Api Controllers` and `Vue.js`. Although this is **not the complete version** and **some features are missing** (like post & site content management) we encourage everyone who has a lot of custom fields and blocks to try out the new version in a new branch to start upgrading your custom components to the new technology stack.
 
 #### Core
 
