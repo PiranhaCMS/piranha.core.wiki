@@ -2,6 +2,23 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 7.0.0 Pre-releases
 
+### 7.0.0-alpha2
+**2019-07-15**
+
+#### Core
+
+* Save drafts of already published content. [#622](https://github.com/PiranhaCMS/piranha.core/issues/622)
+
+#### Manager
+
+* Fixed bug in quote block component
+* Added support for posts
+* Added component for `PostField`
+* Added missing registration for `ColumnBlock`
+* Added extension method for simpler manager registration
+
+***
+
 ### 7.0.0-alpha1
 **2019-06-29**
 
