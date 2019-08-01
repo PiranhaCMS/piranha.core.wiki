@@ -2,6 +2,31 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 7.0.0 Pre-releases
 
+### 7.0.0-alpha3
+**2019-08-01**
+
+#### Core
+
+* Fixed automatic removal of unused tags & categories for drafts. [d085e8e](https://github.com/PiranhaCMS/piranha.core/commit/d085e8e2f3fa1f9591b23910bc109a135c686c2a)
+* Fixed caching for drafts. [786e19f](https://github.com/PiranhaCMS/piranha.core/commit/786e19fd3e7d3d43d0212d347bec88b63445faf9)
+* Added base classes for Razor Pages for draft handling. [329b29b](https://github.com/PiranhaCMS/piranha.core/commit/329b29b97808583ebab36647d230623626665020)
+* Added draft support for MVC controllers. [cb3c2ec](https://github.com/PiranhaCMS/piranha.core/commit/cb3c2ec0f8efbdd3e0406b9d36e85b91743328ce)
+
+#### Manager
+
+* Added page preview. [e7beb3d](https://github.com/PiranhaCMS/piranha.core/commit/e7beb3dd15f3f36093f0ef85f21f0b9c265273c0)
+* Added post preview. [e25ea86](https://github.com/PiranhaCMS/piranha.core/commit/e25ea865020dcbc5d4ad194de329e36b5f56de69)
+* Added page status in sitemap. [6f90d4b](https://github.com/PiranhaCMS/piranha.core/commit/6f90d4be26d02f05c7f8e5b631fcc2102fc8f2e1)
+* Added config for max number of revisions. [430291c](https://github.com/PiranhaCMS/piranha.core/commit/430291cd2bd45ff4b558491be1333fa2ff254953)
+* Added so sitemap is reloaded after site has been saved. [7166d9a](https://github.com/PiranhaCMS/piranha.core/commit/7166d9a0ebc668d6710c56c5a1e87de7b8357bb5)
+* Support for adding & removing sites. [cd749f0](https://github.com/PiranhaCMS/piranha.core/commit/cd749f02c15f857a79c305afa68e90f8aad3078c)
+
+#### Bugfixes
+
+* Sitemap caching issues when updating pages. [#725](https://github.com/PiranhaCMS/piranha.core/issues/725)
+
+***
+
 ### 7.0.0-alpha2
 **2019-07-15**
 
