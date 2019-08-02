@@ -2,6 +2,15 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 7.0.0 Pre-releases
 
+### 7.0.0-alpha4
+**2019-08-02**
+
+#### Manager
+
+* Added support for adding pages add specific positions. [7401fee](https://github.com/PiranhaCMS/piranha.core/commit/7401fee601ab7f268eed8199eee532b009f89594)
+
+***
+
 ### 7.0.0-alpha3
 **2019-08-01**
 
