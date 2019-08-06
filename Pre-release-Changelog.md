@@ -5,6 +5,11 @@ This page contains the complete change log for all of the **pre-releases** for t
 ### 7.0.0-beta1
 **2019-08-06**
 
+> **Known issues**
+>
+> * Can't add list region items for Sites
+> * Content looses focus after reverting a page
+
 #### Core
 
 * Add WebApi module for accessing the IApi. [#229](https://github.com/PiranhaCMS/piranha.core/issues/229)
