@@ -2,6 +2,22 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 7.0.0 Pre-releases
 
+### 7.0.0-beta1
+**2019-08-06**
+
+#### Core
+
+* Add WebApi module for accessing the IApi. [#229](https://github.com/PiranhaCMS/piranha.core/issues/229)
+
+#### Manager
+
+* Fixed bug in list regions for post types. [0c6920f](https://github.com/PiranhaCMS/piranha.core/commit/0c6920f2da51d9045f4af31a9afb83aefc7a1005)
+* Fixed bug in list regions for post types. [b1db24d](https://github.com/PiranhaCMS/piranha.core/commit/b1db24dc60a4c3146000259c9af0a9a7d7aad62e)
+* Fixed so label is not rendered for single field regions. [890fb11](https://github.com/PiranhaCMS/piranha.core/commit/890fb113b3226ee82004bd4f46a9b98e07eb2991)
+* Add content edit for sites. [643a652](https://github.com/PiranhaCMS/piranha.core/commit/643a652a4e091805411e7e84b57a07d0e6a5ce35)
+
+***
+
 ### 7.0.0-alpha4
 **2019-08-02**
 
