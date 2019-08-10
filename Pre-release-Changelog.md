@@ -2,6 +2,23 @@ This page contains the complete change log for all of the **pre-releases** for t
 
 ## 7.0.0 Pre-releases
 
+### 7.0.0-rc1
+**2019-08-10**
+
+#### Manager
+
+* Fixed image scaling bug in Safari for column block [42d4581](https://github.com/PiranhaCMS/piranha.core/commit/42d45816469fe8b299ed22a1c60920e12956b475)
+* Fixed content focus after reverting content [246a4b5](https://github.com/PiranhaCMS/piranha.core/commit/246a4b5cfb3f48675f6833bd833a8a44e709562d)
+* Fixed so ~/manager redirects to the first page available [f23e8c24](https://github.com/PiranhaCMS/piranha.core/commit/f23e8c24a1b4a049c95735ed0bc0782d69442b2b)
+* Added support for list regions on Sites. [922816a](https://github.com/PiranhaCMS/piranha.core/commit/922816a6d6204d584046574119087310b536a66f)
+* Added datepicker to DateField [afc4934](https://github.com/PiranhaCMS/piranha.core/commit/afc4934fd2d4328684710347208c4963419903de)
+* Fixed ordering bug in the Site Edit Modal [c3ef491](https://github.com/PiranhaCMS/piranha.core/commit/c3ef491f8c8474ad4f11d522717b6500425f4102)
+* Added SimpleMDE Markdown field [c61b0262](https://github.com/PiranhaCMS/piranha.core/commit/c61b026217bd25a2da392624c0d3ed98d4387ef1)
+* Added link dialog to Tiny MCE [172318e](https://github.com/PiranhaCMS/piranha.core/commit/172318ecee2d2d5de0786c0e29c78733f3b909b7)
+* Added image dialog to Tiny MCE [2d22c26](https://github.com/PiranhaCMS/piranha.core/commit/2d22c2637fe517dc2b15c6e921ec7acf75239a7b)
+
+***
+
 ### 7.0.0-beta1
 **2019-08-06**
 
