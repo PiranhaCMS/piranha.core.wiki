@@ -1,5 +1,41 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 7.0
+**2019-08-19**
+
+> Starting with this version the Manager interface has changed technology stack and is now built with `Razor Pages` and `VueJs`. Projects developed with earlier versions of Piranha CMS will need to update their view components for **custom blocks** and **custom fields** in order for them to work in the new Manager. For guidance on how to implement custom components, please refer to the official documentation.
+
+#### Core
+
+* Add WebApi module for accessing the IApi. [#229](https://github.com/PiranhaCMS/piranha.core/issues/229)
+* Reference fields should use cached data. [#588](https://github.com/PiranhaCMS/piranha.core/issues/588)
+* Archive service doesn't populate category/tag. [#620](https://github.com/PiranhaCMS/piranha.core/issues/620)
+* Updated posts are not purged from cache. [#603](https://github.com/PiranhaCMS/piranha.core/issues/603)
+* Save drafts of already published content. [#622](https://github.com/PiranhaCMS/piranha.core/issues/622)
+* Saving a copied page throws exception. [#626](https://github.com/PiranhaCMS/piranha.core/issues/626)
+* Null checks of fields. [#692](https://github.com/PiranhaCMS/piranha.core/issues/692)
+
+#### Manager
+
+* Move texts to resources for translation. [#39](https://github.com/PiranhaCMS/piranha.core/issues/39)
+* Media card/gallery view. [#62](https://github.com/PiranhaCMS/piranha.core/issues/62)
+* Update font awesome. [#406](https://github.com/PiranhaCMS/piranha.core/issues/406)
+* New manager interface. [#460](https://github.com/PiranhaCMS/piranha.core/issues/460)
+* Add possibility to add custom buttons to the manager. [#508](https://github.com/PiranhaCMS/piranha.core/issues/508)
+* Horizontal block groups. [#599](https://github.com/PiranhaCMS/piranha.core/issues/599)
+* Possibility to collapse all blocks. [#613](https://github.com/PiranhaCMS/piranha.core/issues/613)
+* Two imagefields on one page aren't updating right. [#614](https://github.com/PiranhaCMS/piranha.core/issues/614)
+* Description on fields. [#621](https://github.com/PiranhaCMS/piranha.core/issues/621)
+* Documents displayed as videos in media. [#629](https://github.com/PiranhaCMS/piranha.core/issues/629)
+* Page ordering past depth of 5. [#636](https://github.com/PiranhaCMS/piranha.core/issues/636)
+
+#### Bugfixes
+
+* PageField & PostField can cause circular reference. [#260](https://github.com/PiranhaCMS/piranha.core/issues/260)
+* Sitemap caching issues when updating pages. [#725](https://github.com/PiranhaCMS/piranha.core/issues/725)
+
+***
+
 ## Version 6.1.0
 **2019-05-01**
 
