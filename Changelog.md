@@ -5,6 +5,9 @@ This page contains all updates in the **official** releases. For information abo
 
 > Starting with this version the Manager interface has changed technology stack and is now built with `Razor Pages` and `VueJs`. Projects developed with earlier versions of Piranha CMS will need to update their view components for **custom blocks** and **custom fields** in order for them to work in the new Manager. For guidance on how to implement custom components, please refer to the official documentation.
 
+> **Known issues**
+> * Manager menu doesn't remove items not valid for the current user. [#756](https://github.com/PiranhaCMS/piranha.core/issues/756)
+
 #### Core
 
 * Add WebApi module for accessing the IApi. [#229](https://github.com/PiranhaCMS/piranha.core/issues/229)
