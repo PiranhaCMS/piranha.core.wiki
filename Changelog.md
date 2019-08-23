@@ -1,5 +1,23 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 7.0 - Service Release 1
+**2019-08-23**
+
+`Piranha.Manager 7.0.1`, `Piranha.Manager.Localization 7.0.1`
+
+#### Manager
+
+* Simplify customizing of Tiny MCE editor. [#761](https://github.com/PiranhaCMS/piranha.core/issues/761)
+
+#### Bugfixes
+
+* Menu includes links when user is not authorized. [#756](https://github.com/PiranhaCMS/piranha.core/issues/756)
+* TinyMCE Dropdowns breaks in column blocks. [#757](https://github.com/PiranhaCMS/piranha.core/issues/757)
+* Empty HTML-block in columns doesn't allocate 100% height. [#762](https://github.com/PiranhaCMS/piranha.core/issues/762)
+* Positioning of Tiny MCE toolbar doesn't work properly. [#763](https://github.com/PiranhaCMS/piranha.core/issues/763)
+
+***
+
 ## Version 7.0
 **2019-08-19**
 
