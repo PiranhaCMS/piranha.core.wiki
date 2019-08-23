@@ -5,6 +5,8 @@ This page contains all updates in the **official** releases. For information abo
 
 `Piranha.Manager 7.0.1`, `Piranha.Manager.Localization 7.0.1`
 
+> This updates contains a simplified way of configuring the Tiny MCE editor. Your can read more about it in the [documentation](http://piranhacms.org/docs/components/html-editor).
+
 #### Manager
 
 * Added full Spanish translations [#760](https://github.com/PiranhaCMS/piranha.core/pull/760)
