@@ -7,6 +7,7 @@ This page contains all updates in the **official** releases. For information abo
 
 #### Manager
 
+* Added full Spanish translations [#760](https://github.com/PiranhaCMS/piranha.core/pull/760)
 * Simplify customizing of Tiny MCE editor. [#761](https://github.com/PiranhaCMS/piranha.core/issues/761)
 
 #### Bugfixes
