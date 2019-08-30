@@ -1,5 +1,26 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 7.0 - Service Release 2
+**2019-08-30**
+
+`Piranha.Manager 7.0.2`, `Piranha.Manager.Localization 7.0.2`
+
+#### Manager
+
+* Added German & Dutch translations. [#768](https://github.com/PiranhaCMS/piranha.core/pull/768)
+* Move manager block styles outside of .block. [#774](https://github.com/PiranhaCMS/piranha.core/issues/774)
+* Add css support for custom block actions. [#775](https://github.com/PiranhaCMS/piranha.core/issues/775)
+* PageField only shows links from the default site. [#777](https://github.com/PiranhaCMS/piranha.core/issues/777)
+* UI Issues in media Gallery view. [#779](https://github.com/PiranhaCMS/piranha.core/issues/779)
+
+#### Bugfixes
+
+* Redirect is missing from the manager UI. [#766](https://github.com/PiranhaCMS/piranha.core/issues/766)
+* EditorConfig initializes Block styles as inline. [#767](https://github.com/PiranhaCMS/piranha.core/issues/767)
+* Mediapicker does not clear filter when changing folder. [#771](https://github.com/PiranhaCMS/piranha.core/issues/771)
+
+***
+
 ### Version 7.0 - Service Release 1
 **2019-08-23**
 
