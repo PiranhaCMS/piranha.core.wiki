@@ -3,7 +3,7 @@ This page contains all updates in the **official** releases. For information abo
 ### Version 7.0 - Service Release 3
 **2019-09-10**
 
-`Piranha 7.0.1`, `Piranha.Manager 7.0.3`, `Piranha.Manager.Localization 7.0.3`
+`Piranha 7.0.1`, `Piranha.Data.EF 7.0.1`, `Piranha.Manager 7.0.3`, `Piranha.Manager.Localization 7.0.3`
 
 ### Manager
 
