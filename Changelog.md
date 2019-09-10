@@ -1,5 +1,25 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 7.0 - Service Release 3
+**2019-09-10**
+
+`Piranha 7.0.1`, `Piranha.Manager 7.0.3`, `Piranha.Manager.Localization 7.0.3`
+
+### Manager
+
+* Confirm deleting site. [#783](https://github.com/PiranhaCMS/piranha.core/issues/783)
+* Draft post does not display in post list. [#793](https://github.com/PiranhaCMS/piranha.core/issues/793)
+* GetTitle on HtmlField should strip HtmlTags. [#795](https://github.com/PiranhaCMS/piranha.core/issues/795)
+* HtmlField does not propagate title change to parent. [#796](https://github.com/PiranhaCMS/piranha.core/issues/796)
+
+### Bugfixes
+
+* Post setting regions doesn't have the "region" class. [#785](https://github.com/PiranhaCMS/piranha.core/issues/785)
+* Site setting regions doesn't have the "region" class. [#792](https://github.com/PiranhaCMS/piranha.core/issues/792)
+* SelectFields does not work for Site Content. [#794](https://github.com/PiranhaCMS/piranha.core/issues/794)
+
+***
+
 ### Version 7.0 - Service Release 2
 **2019-08-30**
 
