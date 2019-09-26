@@ -1,5 +1,31 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 7.0 - Service Release 4
+**2019-09-26**
+
+`Piranha 7.0.2`, `Piranha.Manager 7.0.4`, `Piranha.Manager.Localization 7.0.4`
+
+Big thanks to **[@AlexeyMAGician](https://github.com/AlexeyMAGician)** and **[@121GWJolt](https://github.com/121GWJolt)** for their contributions.
+
+### Core
+
+### Manager
+
+* Default title implementations in BlockGroup. [#800](https://github.com/PiranhaCMS/piranha.core/issues/800)
+* Add Russian translations. [#812](https://github.com/PiranhaCMS/piranha.core/pull/812)
+* Add SRI support for custom manager scripts. [#819](https://github.com/PiranhaCMS/piranha.core/pull/819)
+* Collapse block on load in the manager. [#828](https://github.com/PiranhaCMS/piranha.core/issues/828)
+* Show block title when collapsed. [#829](https://github.com/PiranhaCMS/piranha.core/issues/829)
+
+### Bugfixes
+
+* Getting archive by tag crashes. [#801](https://github.com/PiranhaCMS/piranha.core/issues/801)
+* IsUnlisted = false is not handled when adding Block Group Items. [#821](https://github.com/PiranhaCMS/piranha.core/issues/821)
+* ArchivePage doesn't filter on allowed Post Types. [#827](https://github.com/PiranhaCMS/piranha.core/issues/827)
+* BlockGroup fields not initialized correctly on Create. [#805](https://github.com/PiranhaCMS/piranha.core/issues/805)
+
+***
+
 ### Version 7.0 - Service Release 3
 **2019-09-10**
 
