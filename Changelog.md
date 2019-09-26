@@ -11,8 +11,8 @@ Big thanks to **[@AlexeyMAGician](https://github.com/AlexeyMAGician)** and **[@1
 
 ### Manager
 
-* Default title implementations in BlockGroup. [#800](https://github.com/PiranhaCMS/piranha.core/issues/800)
-* Add Russian translations. [#812](https://github.com/PiranhaCMS/piranha.core/pull/812)
+* Default title implementations for standard Blocks. [#800](https://github.com/PiranhaCMS/piranha.core/issues/800)
+* Add full Russian translations. [#812](https://github.com/PiranhaCMS/piranha.core/pull/812)
 * Add SRI support for custom manager scripts. [#819](https://github.com/PiranhaCMS/piranha.core/pull/819)
 * Collapse block on load in the manager. [#828](https://github.com/PiranhaCMS/piranha.core/issues/828)
 * Show block title when collapsed. [#829](https://github.com/PiranhaCMS/piranha.core/issues/829)
