@@ -5,7 +5,7 @@ This page contains all updates in the **official** releases. For information abo
 
 `Piranha 7.0.2`, `Piranha.Manager 7.0.4`, `Piranha.Manager.Localization 7.0.4`
 
-Big thanks to **[@AlexeyMAGician](https://github.com/AlexeyMAGician)** and **[@121GWJolt](https://github.com/121GWJolt)** for their contributions.
+Big thanks to **[@AlexJPawlak](https://github.com/AlexJPawlak)**, **[@AlexeyMAGician](https://github.com/AlexeyMAGician)** and **[@121GWJolt](https://github.com/121GWJolt)** for their contributions.
 
 ### Core
 
