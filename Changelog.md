@@ -1,13 +1,35 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 7.0 - Service Release 5
+**2019-10-04**
+
+`Piranha 7.0.3`, `Piranha.AspNetCore 7.0.1`, `Piranha.AttributeBuilder 7.0.1`. `Piranha.Data.EF 7.0.2`, `Piranha.Manager 7.0.5`
+
+> Please note that in order to support field meta-data in block groups the following attributes has been **moved** from the namespace `Piranha.AttributeBuilder` to `Piranha.Extend`. 
+> 
+> `FieldAttribute`, `FieldDescriptionAttribute`, `RegionAttribute` and `RegionDescriptionAttribute`.
+
+### Core
+
+* Add support for FieldAttribute to BlockGroup Fields. [#831](https://github.com/PiranhaCMS/piranha.core/issues/831)
+* Add helper method for rendering Css Name from block type. [#835](https://github.com/PiranhaCMS/piranha.core/issues/835)
+* Automatically register custom fields used in blocks. [#839](https://github.com/PiranhaCMS/piranha.core/issues/839)
+
+### Bugfixes
+
+* Custom partials are not rendered in the manager. [#832](https://github.com/PiranhaCMS/piranha.core/issues/834)
+* SelectFields are not initialized for Block Groups. [#834](https://github.com/PiranhaCMS/piranha.core/issues/834)
+* BlockGroup fields are not initialized on load. [#836](https://github.com/PiranhaCMS/piranha.core/issues/836)
+* TinyMCE doesn't clear bogus tags on save. [#838](https://github.com/PiranhaCMS/piranha.core/issues/838)
+
+***
+
 ### Version 7.0 - Service Release 4
 **2019-09-26**
 
 `Piranha 7.0.2`, `Piranha.Manager 7.0.4`, `Piranha.Manager.Localization 7.0.4`
 
 Big thanks to **[@AlexJPawlak](https://github.com/AlexJPawlak)**, **[@AlexeyMAGician](https://github.com/AlexeyMAGician)** and **[@121GWJolt](https://github.com/121GWJolt)** for their contributions.
-
-### Core
 
 ### Manager
 
