@@ -8,6 +8,8 @@ This page contains all updates in the **official** releases. For information abo
 > Please note that in order to support field meta-data in block groups the following attributes has been **moved** from the namespace `Piranha.AttributeBuilder` to `Piranha.Extend`. 
 > 
 > `FieldAttribute`, `FieldDescriptionAttribute`, `RegionAttribute` and `RegionDescriptionAttribute`.
+>
+> Make sure to update your PageTypes, PostTypes and Regions by using the new namespace.
 
 ### Core
 
