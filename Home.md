@@ -8,4 +8,4 @@ The old version of Piranha CMS can still be found [here](https://github.com/pira
 
 ## Documentation
 
-We've started to migrate our Wiki to the documentation section on our official website. Please check the following url for the latest docs. [http://piranhacms.org/docs](http://piranhacms.org/docs)
+The main documentation is available on our site at [https://piranhacms.org/docs](https://piranhacms.org/docs).
