@@ -1,5 +1,37 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 7.1
+**2019-11-14**
+
+> Please note that `TinyMCE` has been moved into it's own package `Piranha.Manager.TinyMCE` which needs to be included into your application to enable WYSIWYG editing. We also provide an alternative package for Summernote which can be used instead (`Piranha.Manager.Summernote`).
+
+### Manager
+
+* Manager UI should remove buttons the admin does not have access to. [#772](https://github.com/PiranhaCMS/piranha.core/issues/772)
+* BlockDisplayMode.Vertical component. [#791](https://github.com/PiranhaCMS/piranha.core/issues/791)
+* Move TinyMCE into a separate module. [#815](https://github.com/PiranhaCMS/piranha.core/issues/815)
+* Media System Performance enhancement #845. [#845](https://github.com/PiranhaCMS/piranha.core/pull/845)
+* Delete confirmations in manager. [#847](https://github.com/PiranhaCMS/piranha.core/issues/847)
+* Cannot choose route for page. [#856](https://github.com/PiranhaCMS/piranha.core/issues/856)
+* Add paging in manager archive view. [#860](https://github.com/PiranhaCMS/piranha.core/issues/860)
+* Add post should not be a dropdown if Archive only has one post type. [#871](https://github.com/PiranhaCMS/piranha.core/issues/871)
+* Add client side validation for manager forms. [#872](https://github.com/PiranhaCMS/piranha.core/issues/872)
+* Full support for Toolbar actions. [#873](https://github.com/PiranhaCMS/piranha.core/issues/873)
+* Can we make piranha play nice with swashbuckle?. [#876](https://github.com/PiranhaCMS/piranha.core/issues/876)
+* Support for SVG images. [#879](https://github.com/PiranhaCMS/piranha.core/issues/879)
+* Password validation. [#883](https://github.com/PiranhaCMS/piranha.core/issues/883)
+* Improve styling on global fields for Horizontal Block Groups. [#896](https://github.com/PiranhaCMS/piranha.core/issues/896)
+* Move folders in the media library. [#904](https://github.com/PiranhaCMS/piranha.core/issues/904)
+
+### Bugfixes
+
+* Flush cache after changing site host url. [#516](https://github.com/PiranhaCMS/piranha.core/issues/516)
+* Sitemap is not purged correctly from cache. [#855](https://github.com/PiranhaCMS/piranha.core/issues/855)
+* DateField saves time of day (sort of) when using Datepicker. [#877](https://github.com/PiranhaCMS/piranha.core/issues/877)
+* Updating an image moves the image to the root of the media library. [#892](https://github.com/PiranhaCMS/piranha.core/issues/892)
+
+***
+
 ### Version 7.0 - Service Release 5
 **2019-10-04**
 
