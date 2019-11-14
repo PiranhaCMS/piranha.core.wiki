@@ -3,7 +3,9 @@ This page contains all updates in the **official** releases. For information abo
 ### Version 7.1
 **2019-11-14**
 
-> Please note that `TinyMCE` has been moved into it's own package `Piranha.Manager.TinyMCE` which needs to be included into your application to enable WYSIWYG editing. We also provide an alternative package for Summernote which can be used instead (`Piranha.Manager.Summernote`).
+Big thanks to **[@121GWJolt](https://github.com/121GWJolt)** for his contributions.
+
+> Please note that TinyMCE has been moved into it's own package `Piranha.Manager.TinyMCE` which needs to be included into your application to enable WYSIWYG editing. We also provide an alternative package for Summernote which can be used instead (`Piranha.Manager.Summernote`).
 
 ### Manager
 
