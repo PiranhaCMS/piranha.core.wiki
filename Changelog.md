@@ -3,9 +3,35 @@ This page contains all updates in the **official** releases. For information abo
 ## Version 7.1
 **2019-11-15**
 
-> Please note that TinyMCE has been moved into it's own package `Piranha.Manager.TinyMCE` which needs to be included into your application to enable WYSIWYG editing. We also provide an alternative package for Summernote which can be used instead (`Piranha.Manager.Summernote`).
+> Please note that TinyMCE has been moved into it's own package which needs to be included into your application to enable WYSIWYG editing. We now also provide an alternative package for Summernote. 
 
-Big thanks to **[@121GWJolt](https://github.com/121GWJolt)** for his contributions.
+To install TinyMCE into your application you need to add the package:
+
+`Piranha.Manager.TinyMCE`
+
+Then add the following lines to your `Startup.cs`
+
+~~~ csharp
+public void ConfigureServices(IServiceCollection services)
+{
+    ...
+
+    services.AddPiranhaTinyMCE();
+
+    ...
+}
+
+public void Configure(IApplicationBuilder app, IHostingEnvironment env, IApi api)
+{
+    ...
+
+    app.UsePiranhaTinyMCE();
+
+    ...
+}
+~~~
+
+Big thanks to **[@121GWJolt](https://github.com/121GWJolt)** for his contributions and all of the people who has helped our translating the manager.
 
 ### Manager
 
