@@ -3,7 +3,7 @@ This page contains all updates in the **official** releases. For information abo
 ## Version 8.0
 **2019-12-05**
 
-> This version includes updating to `.NET Core 3.1` which of course means a couple of breaking changes. Before updating, make sure to read through the notes below.
+> This version includes updating to `.NET Core 3.1` which of course means a couple of breaking changes. Before updating, make sure to read through the notes below. For detailed upgrade instructions, please refer to this [article](http://piranhacms.org/blog/announcing-80-for-net-core-31).
 
 Big thanks to **[@bignfat](https://github.com/bignfat)** and **[@Urreman](https://github.com/Urreman)** for their contributions and all of the people who has helped with translating the manager.
 
