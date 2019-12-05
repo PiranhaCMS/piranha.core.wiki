@@ -1,5 +1,34 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+## Version 8.0
+**2019-12-05**
+
+> This version includes updating to `.NET Core 3.1` which of course means a couple of breaking changes. Before updating, make sure to read through the notes below.
+
+Big thanks to **[@bignfat](https://github.com/bignfat)** and **[@Urreman](https://github.com/Urreman)** for their contributions and all of the people who has helped with translating the manager.
+
+### Breaking Changes
+
+* As Microsoft has changed the underlying component for handling `SQLite` and changed how `Guid` columns are represented for `SQLite`, migrating an existing database won't be possible. Instead setup a new database and migrate the data.
+
+### Core
+
+* Support routing for Archives positioned below a page. [#699](https://github.com/PiranhaCMS/piranha.core/issues/699)
+* Upgrade to `.NET Core 3.1`. [#878](https://github.com/PiranhaCMS/piranha.core/issues/878)
+* Simplify Startup for integrated applications. [#935](https://github.com/PiranhaCMS/piranha.core/issues/935)
+
+### Manager
+
+* User save should use IdentityResults. [#916](https://github.com/PiranhaCMS/piranha.core/issues/916)
+* Add delete confirm in user list. [#917](https://github.com/PiranhaCMS/piranha.core/issues/917)
+
+### Bugfixes
+
+* SelectField is not populated if used in a collection region. [#930](https://github.com/PiranhaCMS/piranha.core/issues/930)
+* Manager resources doesn't work in HTTPS behind a reverse proxy. [#934](https://github.com/PiranhaCMS/piranha.core/issues/934)
+
+***
+
 ## Version 7.1
 **2019-11-15**
 
