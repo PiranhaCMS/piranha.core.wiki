@@ -7,22 +7,26 @@ This page contains all updates in the **official** releases. For information abo
 
 Big thanks to **[@bignfat](https://github.com/bignfat)** and **[@Urreman](https://github.com/Urreman)** for their contributions and all of the people who has helped with translating the manager.
 
-### Breaking Changes
+#### Known Issues
+
+* `Piranha.Azure.BlobStorage` has a faulty reference. If you're using this package, please add a manual package reference to `Microsoft.Azure.Storage.Blob 11.1.0` in your project.
+
+#### Breaking Changes
 
 * As Microsoft has changed the underlying component for handling `SQLite` and changed how `Guid` columns are represented for `SQLite`, migrating an existing database won't be possible. Instead setup a new database and migrate the data.
 
-### Core
+#### Core
 
 * Support routing for Archives positioned below a page. [#699](https://github.com/PiranhaCMS/piranha.core/issues/699)
 * Upgrade to `.NET Core 3.1`. [#878](https://github.com/PiranhaCMS/piranha.core/issues/878)
 * Simplify Startup for integrated applications. [#935](https://github.com/PiranhaCMS/piranha.core/issues/935)
 
-### Manager
+#### Manager
 
 * User save should use IdentityResults. [#916](https://github.com/PiranhaCMS/piranha.core/issues/916)
 * Add delete confirm in user list. [#917](https://github.com/PiranhaCMS/piranha.core/issues/917)
 
-### Bugfixes
+#### Bugfixes
 
 * SelectField is not populated if used in a collection region. [#930](https://github.com/PiranhaCMS/piranha.core/issues/930)
 * Manager resources doesn't work in HTTPS behind a reverse proxy. [#934](https://github.com/PiranhaCMS/piranha.core/issues/934)
@@ -62,7 +66,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, IApi api
 
 Big thanks to **[@121GWJolt](https://github.com/121GWJolt)** for his contributions and all of the people who has helped our translating the manager.
 
-### Manager
+#### Manager
 
 * Manager UI should remove buttons the admin does not have access to. [#772](https://github.com/PiranhaCMS/piranha.core/issues/772)
 * BlockDisplayMode.Vertical component. [#791](https://github.com/PiranhaCMS/piranha.core/issues/791)
@@ -80,7 +84,7 @@ Big thanks to **[@121GWJolt](https://github.com/121GWJolt)** for his contributio
 * Improve styling on global fields for Horizontal Block Groups. [#896](https://github.com/PiranhaCMS/piranha.core/issues/896)
 * Move folders in the media library. [#904](https://github.com/PiranhaCMS/piranha.core/issues/904)
 
-### Bugfixes
+#### Bugfixes
 
 * Flush cache after changing site host url. [#516](https://github.com/PiranhaCMS/piranha.core/issues/516)
 * Sitemap is not purged correctly from cache. [#855](https://github.com/PiranhaCMS/piranha.core/issues/855)
@@ -100,13 +104,13 @@ Big thanks to **[@121GWJolt](https://github.com/121GWJolt)** for his contributio
 >
 > Make sure to update your PageTypes, PostTypes and Regions by using the new namespace.
 
-### Core
+#### Core
 
 * Add support for FieldAttribute to BlockGroup Fields. [#831](https://github.com/PiranhaCMS/piranha.core/issues/831)
 * Add helper method for rendering Css Name from block type. [#835](https://github.com/PiranhaCMS/piranha.core/issues/835)
 * Automatically register custom fields used in blocks. [#839](https://github.com/PiranhaCMS/piranha.core/issues/839)
 
-### Bugfixes
+#### Bugfixes
 
 * Custom partials are not rendered in the manager. [#832](https://github.com/PiranhaCMS/piranha.core/issues/834)
 * SelectFields are not initialized for Block Groups. [#834](https://github.com/PiranhaCMS/piranha.core/issues/834)
@@ -122,7 +126,7 @@ Big thanks to **[@121GWJolt](https://github.com/121GWJolt)** for his contributio
 
 Big thanks to **[@AlexJPawlak](https://github.com/AlexJPawlak)**, **[@AlexeyMAGician](https://github.com/AlexeyMAGician)** and **[@121GWJolt](https://github.com/121GWJolt)** for their contributions.
 
-### Manager
+#### Manager
 
 * Default title implementations for standard Blocks. [#800](https://github.com/PiranhaCMS/piranha.core/issues/800)
 * Add full Russian & Polish translations. [#812](https://github.com/PiranhaCMS/piranha.core/pull/812)
@@ -130,7 +134,7 @@ Big thanks to **[@AlexJPawlak](https://github.com/AlexJPawlak)**, **[@AlexeyMAGi
 * Collapse block on load in the manager. [#828](https://github.com/PiranhaCMS/piranha.core/issues/828)
 * Show block title when collapsed. [#829](https://github.com/PiranhaCMS/piranha.core/issues/829)
 
-### Bugfixes
+#### Bugfixes
 
 * Getting archive by tag crashes. [#801](https://github.com/PiranhaCMS/piranha.core/issues/801)
 * IsUnlisted = false is not handled when adding Block Group Items. [#821](https://github.com/PiranhaCMS/piranha.core/issues/821)
@@ -144,14 +148,14 @@ Big thanks to **[@AlexJPawlak](https://github.com/AlexJPawlak)**, **[@AlexeyMAGi
 
 `Piranha 7.0.1`, `Piranha.Data.EF 7.0.1`, `Piranha.Manager 7.0.3`, `Piranha.Manager.Localization 7.0.3`
 
-### Manager
+#### Manager
 
 * Confirm deleting site. [#783](https://github.com/PiranhaCMS/piranha.core/issues/783)
 * Draft post does not display in post list. [#793](https://github.com/PiranhaCMS/piranha.core/issues/793)
 * GetTitle on HtmlField should strip HtmlTags. [#795](https://github.com/PiranhaCMS/piranha.core/issues/795)
 * HtmlField does not propagate title change to parent. [#796](https://github.com/PiranhaCMS/piranha.core/issues/796)
 
-### Bugfixes
+#### Bugfixes
 
 * Post setting regions doesn't have the "region" class. [#785](https://github.com/PiranhaCMS/piranha.core/issues/785)
 * Site setting regions doesn't have the "region" class. [#792](https://github.com/PiranhaCMS/piranha.core/issues/792)
