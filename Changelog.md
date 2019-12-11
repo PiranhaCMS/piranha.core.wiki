@@ -1,5 +1,21 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 8.0 - Service Release 1
+**2019-12-11**
+
+`Piranha 8.0.1`, `Piranha.AspNetCore 8.0.1`, `Piranha.Azure.BlobStorage 8.0.1`
+
+#### Bugfixes
+
+* Field description not being display in list region. [#938](https://github.com/PiranhaCMS/piranha.core/issues/938)
+* New list item not getting the ListTitlePlaceholder value if it was set. [#939](https://github.com/PiranhaCMS/piranha.core/issues/939)
+* Add option for runtime view compilation to simple startup. [#941](https://github.com/PiranhaCMS/piranha.core/issues/941)
+* Page parameter in ArchiveModel.OnGet is always null. [#942](https://github.com/PiranhaCMS/piranha.core/issues/942)
+* Integrated middleware does not pass on query params. [#943](https://github.com/PiranhaCMS/piranha.core/issues/943)
+* Piranha.Azure.BlobStorage as wrong package reference. [#944](https://github.com/PiranhaCMS/piranha.core/issues/944)
+
+***
+
 ## Version 8.0
 **2019-12-05**
 
