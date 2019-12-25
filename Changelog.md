@@ -1,5 +1,22 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 8.0 - Service Release 2
+**2019-12-25**
+
+`Piranha 8.0.2`, `Piranha.AspNetCore 8.0.2`
+
+#### Core
+
+* Allow more configuration for Integrated Middleware. [#954](https://github.com/PiranhaCMS/piranha.core/issues/954)
+
+#### Bugfixes
+
+* Non-Integrated Middleware Fails check for Preview Claims. [#953](https://github.com/PiranhaCMS/piranha.core/issues/953)
+* HTTP Caching is missing from Integrated middleware. [#955](https://github.com/PiranhaCMS/piranha.core/issues/955)
+* Redirect is missing from Integrated Middleware. [#956](https://github.com/PiranhaCMS/piranha.core/issues/956)
+
+***
+
 ### Version 8.0 - Service Release 1
 **2019-12-11**
 
