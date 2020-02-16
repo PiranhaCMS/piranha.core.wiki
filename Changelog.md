@@ -5,6 +5,8 @@ This page contains all updates in the **official** releases. For information abo
 
 > Please note that in this versions all EF Migrations have been pulled out into provider specific packages due to changes in how migrations are generated for EF Core `3.1`. Check the template projects and the docs for reference.
 
+Big thanks to [@gyfke](https://github.com/gyfke), [@lukethenuke](https://github.com/lukethenuke), [@mikaellindemann](https://github.com/mikaellindemann) and [@psandgren](https://github.com/psandgren) for their contributions and all of the people who has helped with translating the manager.
+
 #### Core
 
 * Add native comment system. [#186](https://github.com/PiranhaCMS/piranha.core/issues/186)
