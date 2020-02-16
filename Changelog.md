@@ -3,6 +3,8 @@ This page contains all updates in the **official** releases. For information abo
 ### Version 8.1
 **2020-02-16**
 
+> Please note that in this versions all EF Migrations have been pulled out into provider specific packages due to changes in how migrations are generated for EF Core `3.1`. Check the template projects and the docs for reference.
+
 #### Core
 
 * Add native comment system. [#186](https://github.com/PiranhaCMS/piranha.core/issues/186)
