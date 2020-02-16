@@ -1,5 +1,44 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 8.1
+**2020-02-16**
+
+#### Core
+
+* Add native comment system. [#186](https://github.com/PiranhaCMS/piranha.core/issues/186)
+* Add hook for extending Sitemap generation. [#961](https://github.com/PiranhaCMS/piranha.core/issues/961)
+* Add option for UseSitemapRouting to IntegratedMiddleware. [#979](https://github.com/PiranhaCMS/piranha.core/issues/979)
+* Store hostnames for current request. [#986](https://github.com/PiranhaCMS/piranha.core/issues/986)
+* Updated Manager Bootstrap to v4.4.1 [#997](https://github.com/PiranhaCMS/piranha.core/pull/997)
+* Add meta-fields for media assets. [#1020](https://github.com/PiranhaCMS/piranha.core/issues/1020)
+* Asynchronous SaveChanges for Identity. [#1023](https://github.com/PiranhaCMS/piranha.core/issues/1023)
+* Add support for permissions on Pages & Posts. [#1025](https://github.com/PiranhaCMS/piranha.core/issues/1025)
+
+#### Manager
+
+* Add Generic Block rendering. [#820](https://github.com/PiranhaCMS/piranha.core/issues/820)
+* Use push state to store active folder in the media view. [#867](https://github.com/PiranhaCMS/piranha.core/issues/867)
+* Keyboard command for saving content in the manager. [#891](https://github.com/PiranhaCMS/piranha.core/issues/891)
+* Redesign config view for more space. [#964](https://github.com/PiranhaCMS/piranha.core/issues/964)
+* Updated Manager Bootstrap to v4.4.1 [#997](https://github.com/PiranhaCMS/piranha.core/pull/997)
+* Hide archive & site in PostPicker in modal when not needed. [#1003](https://github.com/PiranhaCMS/piranha.core/issues/1003)
+* Placeholders in the User/Edit are not localized. [#1014](https://github.com/PiranhaCMS/piranha.core/issues/1014)
+* Update manager media library. [#1024](https://github.com/PiranhaCMS/piranha.core/issues/1024)
+* No error message on login page when used wrong password or username. [#1027](https://github.com/PiranhaCMS/piranha.core/issues/1027)
+* Compile .vue templates into components. [#1034](https://github.com/PiranhaCMS/piranha.core/pull/1034)
+
+#### Bugfixes
+
+* ListExpand not working for collection regions. [#888](https://github.com/PiranhaCMS/piranha.core/issues/888)
+* Manager resources doesn't work behind a reverse proxy. [#934](https://github.com/PiranhaCMS/piranha.core/issues/934)
+* No button to add post for new archive. [#948](https://github.com/PiranhaCMS/piranha.core/issues/948)
+* Preview resize works in debug environment but not deployed. [#987](https://github.com/PiranhaCMS/piranha.core/issues/987)
+* The alias manager always uses the default site. [#1002](https://github.com/PiranhaCMS/piranha.core/issues/1002)
+* Redirect after successful manager login. [#1019](https://github.com/PiranhaCMS/piranha.core/issues/1019)
+* Specific Vue components give a compilation error on page-load. [#1021](https://github.com/PiranhaCMS/piranha.core/issues/1021)
+
+***
+
 ### Version 8.0 - Service Release 2
 **2019-12-25**
 
