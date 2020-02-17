@@ -1,5 +1,18 @@
 This page contains all updates in the **official** releases. For information about what's been updated in the pre-releases, please refer to [[Pre-release Changelog]].
 
+### Version 8.1 - Service Release 1
+**2020-02-17**
+
+`Piranha.Data.EF 8.1.1`, `Piranha.Data.EF.MySql 8.1.1`, `Piranha.Data.EF.SQLite 8.1.1`, `Piranha.Data.EF.SQLServer 8.1.1`
+
+> This service release fixes a critical failure in the Post Service where an async method call is not awaited properly, causing threading issues.
+
+#### Bugfixes
+
+* Async operation not awaited in `ContentService.Transform`. [#1051](https://github.com/PiranhaCMS/piranha.core/issues/1051)
+
+***
+
 ### Version 8.1
 **2020-02-16**
 
